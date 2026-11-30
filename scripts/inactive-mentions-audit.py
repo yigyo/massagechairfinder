@@ -25,17 +25,20 @@ ALLOW = [
 ]
 
 src = open("lib/chairs.ts", encoding="utf-8").read()
-active, inactive = set(), {}
-for b in re.split(r"\n  \{\n", src)[1:]:
-    i = re.search(r"id:\s*'([^']+)'", b); n = re.search(r"name:\s*'([^']+)'", b)
+src = src[src.index("export const CHAIRS"):]
+# Split on each record's id, not on "\n  {\n": some records open as "  {    id: ..."
+# on one line, and the old split silently skipped 77 of 191 chairs (fixed 2026-11-30,
+# found when all 10 Medical Breakthrough chairs passed while still named in articles).
+records = re.split(r"(?=\bid:\s*')", src)[1:]
+active, inactive, active_ids = set(), {}, set()
+for b in records:
+    i = re.search(r"id:\s*'([^']+)'", b); n = re.search(r"name:\s*['\"]([^'\"]+)['\"]", b)
     a = re.search(r"\bactive:\s*(true|false)", b); m = re.search(r"\bmcfActive:\s*(true|false)", b)
     if not (i and n and a): continue
     if a.group(1) == "true" and not (m and m.group(1) == "false"):
-        active.add(n.group(1))
+        active.add(n.group(1)); active_ids.add(i.group(1))
     else:
         inactive[i.group(1)] = n.group(1)
-active_ids = {re.search(r"id:\s*'([^']+)'", b).group(1) for b in re.split(r"\n  \{\n", src)[1:]
-              if re.search(r"id:\s*'([^']+)'", b) and re.search(r"\bactive:\s*true", b)}
 
 files = [f for f in glob.glob("app/**/*.tsx", recursive=True) if "/api/" not in f]
 files += ["lib/local-articles.ts", "lib/local-brands.ts", "lib/nav-data.ts"]
