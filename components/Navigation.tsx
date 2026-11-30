@@ -55,7 +55,6 @@ const BY_BRAND_CHILDREN: NavChild[] = [
   { label: 'Koyo',               href: '/brands/koyo' },
   { label: 'Kyota',              href: '/brands/kyota' },
   { label: 'Luraco',             href: '/brands/luraco' },
-  { label: 'Medical Breakthrough', href: '/brands/medical-breakthrough' },
   { label: 'Nouhaus',            href: '/brands/nouhaus' },
   { label: 'OHCO',               href: '/brands/ohco' },
   { label: 'Ogawa',              href: '/brands/ogawa' },
@@ -68,7 +67,6 @@ const BY_BRAND_CHILDREN: NavChild[] = [
   { label: 'Sharper Image',      href: '/brands/sharper-image' },
   { label: 'Svago',              href: '/brands/svago' },
   { label: 'Synca Wellness',     href: '/brands/synca-wellness' },
-  { label: 'Theramedic',         href: '/brands/theramedic' },
   { label: 'Titan',              href: '/brands/titan' },
 ]
 

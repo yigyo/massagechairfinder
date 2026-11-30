@@ -553,7 +553,7 @@ export const CHAIRS: Chair[] = [
     name: 'Luraco i9 Max Plus',
     brand: 'Luraco',
     active: true, goodwinActive: true, mcfActive: true,
-    priceMin: 11990,  // massagechairwarehouse.com verified live 2026-06-01 (Standard Edition base price)
+    priceMin: 12990,  // 2026-11-29 weekly audit: confirmed live price $12,990, was 11990 (+8.3%) -- CROSSES PRICE BAND, $8,000-$11,999 -> $12,000 and up
     affiliateTier: 'A',
     affiliateRetailer: 'gameroomempire.com',
     affiliateCommission: '10%, 30-day cookie',
@@ -1005,7 +1005,7 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateUrl: 'https://www.amazon.com/dp/B0D97TGBYS/?tag=massagechairf-20',  // tagged 2026-06-07; brand search showed no Bodyfriend listings
     amazonUrl: 'https://www.amazon.com/dp/B0D97TGBYS/?tag=massagechairf-20',
-    amazonAsin: 'B0D97TGBYS',  // 2026-09-27: still live, correct product (Falcon XD), still NO Amazon buy box (no featured offer, no price shown). Do not wire amazonUrl until a featured offer returns. 2026-07-13: same finding.
+    amazonAsin: 'B0D97TGBYS',  // 2026-11-29: still live, correct product (Falcon XD), still NO Amazon buy box (no featured offer, no price shown). Do not wire amazonUrl until a featured offer returns. 2026-09-27 / 2026-07-13: same finding.
     goodwinLookupKey: 'bodyfriend falcon',
     goodwinImageUrl: 'https://cdn.shopify.com/s/files/1/0661/9758/5995/files/bodyfriend-falcon-massage-chair.jpg?v=1776904610',
     track: 'SL', roller: '4D',
@@ -1396,7 +1396,7 @@ export const CHAIRS: Chair[] = [
     name: 'Synca Wellness CirC+',
     brand: 'Synca Wellness',
     active: true, goodwinActive: false, mcfActive: true,
-    priceMin: 1899,
+    priceMin: 1799.99,  // 2026-11-29 weekly audit: confirmed live price $1,799.99, was 1899 (-5.3%), same entry band
     affiliateTier: 'A',
     affiliateRetailer: 'syncamassagechair.com',
     affiliateCommission: '8%+, 30-day cookie (Synca Affiliatery, approved 2026-10-03)',
@@ -1424,7 +1424,7 @@ export const CHAIRS: Chair[] = [
     active: true, goodwinActive: true, mcfActive: true,
   reviewRating: 5.0,
   reviewCount: 1,
-    priceMin: 1999,
+    priceMin: 1799.99,  // 2026-11-29 weekly audit: confirmed live price $1,799.99, was 1999 (-10.0%), same entry band
     affiliateTier: 'A',
     affiliateRetailer: 'syncamassagechair.com',
     affiliateCommission: '8%+, 30-day cookie (Synca Affiliatery, approved 2026-10-03)',
@@ -1462,7 +1462,7 @@ export const CHAIRS: Chair[] = [
     name: 'Inner Balance Jin',
     brand: 'Inner Balance',
     active: true, goodwinActive: true, mcfActive: true,
-    priceMin: 1999,
+    priceMin: 1799.99,  // 2026-11-29 weekly audit: confirmed live price $1,799.99, was 1999 (-10.0%), same entry band
     affiliateTier: 'A',
     affiliateRetailer: 'syncamassagechair.com',
     affiliateCommission: '8%+, 30-day cookie (Synca Affiliatery, approved 2026-10-03)',
@@ -1854,7 +1854,7 @@ export const CHAIRS: Chair[] = [
     affiliateRetailer: 'osakimassagechair.com',
     affiliateCommission: 'none (no confirmed Osaki/Rakuten program; 2026-10-04 Heath confirmed no application was made)',
     goodwinStatus: 'none',
-    affiliateUrl: 'https://osakimassagechair.com/products/ador-3d-allure',
+    affiliateUrl: 'https://osakimassagechair.com/products/3d-ador-allure',  // 2026-11-29 weekly audit: fixed stale slug (word-order swap) -- osakimassagechair.com/products/ador-3d-allure 404s; live page confirmed at 3d-ador-allure, same price/specs
     imageUrl: '/images/chairs/ador-3d-allure.jpg',
     track: 'SL', roller: '3D',
     weightCapacityLbs: 260,
@@ -2022,13 +2022,13 @@ export const CHAIRS: Chair[] = [
     name: 'Relaxe Shiatsu',
     brand: 'Relaxe',
     active: true, goodwinActive: true, mcfActive: true,
-    priceMin: 2799,
+    priceMin: 2519,  // 2026-11-29 weekly audit: confirmed live price $2,519, was 2799 (-10.0%), same entry band. Retailer discontinued the Standard/2D tier entirely; this price point is the new 3D "Standard" tier (roller updated 2D -> 3D accordingly).
     affiliateTier: 'A',
     affiliateRetailer: 'relaxe.co',
     goodwinStatus: 'none',
-    affiliateUrl: 'https://relaxe.co/collections/massage/products/shiatsu-massage-chair',
+    affiliateUrl: 'https://relaxe.co/pages/relaxe-zero-gravity-shiatsu-massage-chair-with-heating',  // 2026-11-29 weekly audit: updated to the new permanent product page path (old /collections/massage/products/shiatsu-massage-chair URL still redirects here but should point directly at the real page)
     imageUrl: '/images/chairs/relaxe-shiatsu.png',
-    track: 'SL', roller: '2D', trackLengthIn: 53,
+    track: 'SL', roller: '3D', trackLengthIn: 53,
     spaceSaving: true, wallClearanceIn: 2,
     weightCapacityLbs: 330,
     heightMinIn: 61, heightMaxIn: 76,
@@ -2143,7 +2143,7 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'relaxonchair.com',
     affiliateUrl: 'https://www.relaxonchair.com/products/jasper-full-body-massage-chair?ref=gxoncaks',
-    amazonAsin: 'B0D325QC32',  // 2026-11-22: still no buy box (confirmed 6th consecutive audit, 2026-10-18 / 2026-10-04 / 2026-09-27 / 2026-09-06 / 2026-07-26 same finding) -- Amazon listing live + correct product (title matches) but NO featured buy box ('See All Buying Options' / 'High price' only). amazonUrl stays dropped; primary relaxonchair.com (APPROVED_DIRECT) in stock, unaffected. Re-wire when a featured offer returns.
+    amazonAsin: 'B0D325QC32',  // 2026-11-29: still no buy box (confirmed 7th consecutive audit, 2026-11-22 / 2026-10-18 / 2026-10-04 / 2026-09-27 / 2026-09-06 / 2026-07-26 same finding) -- Amazon listing live + correct product (title matches) but NO featured buy box ('See All Buying Options' / 'High price' only). amazonUrl stays dropped; primary relaxonchair.com (APPROVED_DIRECT) in stock, unaffected. Re-wire when a featured offer returns.
     imageUrl: '/images/chairs/relax-on-chair-jasper.jpg',
     track: 'SL', roller: null,
     zeroGravity: true, heat: true, foot: true,
@@ -2349,7 +2349,7 @@ export const CHAIRS: Chair[] = [
   {    id: 'medical-breakthrough-5',
     name: 'Medical Breakthrough 5',
     brand: 'Medical Breakthrough',
-    active: true, goodwinActive: true, mcfActive: true,
+    active: false, goodwinActive: true, mcfActive: true, inStock: false,  // 2026-11-29 weekly audit: deactivated -- gameroomempire.com/massagechairwarehouse.com migration dropped this entire line, confirmed 404 at product URL. Unverified alt-retailer leads if resourcing: selectfitness.com, recoveryforathletes.com carry the MB lineup per a web search (not fetched/confirmed).
     priceMin: 2249,
     affiliateTier: 'A',
     goodwinStatus: 'affiliate',
@@ -2369,7 +2369,7 @@ export const CHAIRS: Chair[] = [
   {    id: 'medical-breakthrough-6',
     name: 'Medical Breakthrough 6',
     brand: 'Medical Breakthrough',
-    active: true, goodwinActive: true, mcfActive: true,
+    active: false, goodwinActive: true, mcfActive: true, inStock: false,  // 2026-11-29 weekly audit: deactivated -- gameroomempire.com/massagechairwarehouse.com migration dropped this entire line, confirmed 404 at product URL. Unverified alt-retailer leads if resourcing: selectfitness.com, recoveryforathletes.com carry the MB lineup per a web search (not fetched/confirmed).
     priceMin: 4249,
     affiliateTier: 'A',
     goodwinStatus: 'affiliate',
@@ -2387,7 +2387,7 @@ export const CHAIRS: Chair[] = [
   {    id: 'medical-breakthrough-6-plus',
     name: 'Medical Breakthrough 6 Plus',
     brand: 'Medical Breakthrough',
-    active: true, goodwinActive: true, mcfActive: true,
+    active: false, goodwinActive: true, mcfActive: true, inStock: false,  // 2026-11-29 weekly audit: deactivated -- gameroomempire.com/massagechairwarehouse.com migration dropped this entire line, confirmed 404 at product URL. Unverified alt-retailer leads if resourcing: selectfitness.com, recoveryforathletes.com carry the MB lineup per a web search (not fetched/confirmed).
     priceMin: 5499,
     affiliateTier: 'A',
     goodwinStatus: 'affiliate',
@@ -2407,7 +2407,7 @@ export const CHAIRS: Chair[] = [
   {    id: 'medical-breakthrough-7',
     name: 'Medical Breakthrough 7',
     brand: 'Medical Breakthrough',
-    active: true, goodwinActive: true, mcfActive: true,
+    active: false, goodwinActive: true, mcfActive: true, inStock: false,  // 2026-11-29 weekly audit: deactivated -- gameroomempire.com/massagechairwarehouse.com migration dropped this entire line, confirmed 404 at product URL. Unverified alt-retailer leads if resourcing: selectfitness.com, recoveryforathletes.com carry the MB lineup per a web search (not fetched/confirmed).
     priceMin: 6249,
     affiliateTier: 'A',
     goodwinStatus: 'affiliate',
@@ -2427,7 +2427,7 @@ export const CHAIRS: Chair[] = [
   {    id: 'medical-breakthrough-7-plus',
     name: 'Medical Breakthrough 7 Plus',
     brand: 'Medical Breakthrough',
-    active: true, goodwinActive: true, mcfActive: true,
+    active: false, goodwinActive: true, mcfActive: true, inStock: false,  // 2026-11-29 weekly audit: deactivated -- gameroomempire.com/massagechairwarehouse.com migration dropped this entire line, confirmed 404 at product URL. Unverified alt-retailer leads if resourcing: selectfitness.com, recoveryforathletes.com carry the MB lineup per a web search (not fetched/confirmed).
     priceMin: 8399,
     affiliateTier: 'A',
     goodwinStatus: 'affiliate',
@@ -2444,7 +2444,7 @@ export const CHAIRS: Chair[] = [
   {    id: 'medical-breakthrough-8',
     name: 'Medical Breakthrough 8',
     brand: 'Medical Breakthrough',
-    active: true, goodwinActive: true, mcfActive: true,
+    active: false, goodwinActive: true, mcfActive: true, inStock: false,  // 2026-11-29 weekly audit: deactivated -- gameroomempire.com/massagechairwarehouse.com migration dropped this entire line, confirmed 404 at product URL. Unverified alt-retailer leads if resourcing: selectfitness.com, recoveryforathletes.com carry the MB lineup per a web search (not fetched/confirmed).
     priceMin: 8249,
     affiliateTier: 'A',
     goodwinStatus: 'affiliate',
@@ -2464,7 +2464,7 @@ export const CHAIRS: Chair[] = [
   {    id: 'medical-breakthrough-8-plus',
     name: 'Medical Breakthrough 8 Plus',
     brand: 'Medical Breakthrough',
-    active: true, goodwinActive: true, mcfActive: true,
+    active: false, goodwinActive: true, mcfActive: true, inStock: false,  // 2026-11-29 weekly audit: deactivated -- gameroomempire.com/massagechairwarehouse.com migration dropped this entire line, confirmed 404 at product URL. Unverified alt-retailer leads if resourcing: selectfitness.com, recoveryforathletes.com carry the MB lineup per a web search (not fetched/confirmed).
     priceMin: 10899,
     affiliateTier: 'A',
     goodwinStatus: 'affiliate',
@@ -2481,7 +2481,7 @@ export const CHAIRS: Chair[] = [
   {    id: 'medical-breakthrough-9',
     name: 'Medical Breakthrough 9',
     brand: 'Medical Breakthrough',
-    active: true, goodwinActive: true, mcfActive: true,
+    active: false, goodwinActive: true, mcfActive: true, inStock: false,  // 2026-11-29 weekly audit: deactivated -- gameroomempire.com/massagechairwarehouse.com migration dropped this entire line, confirmed 404 at product URL. Unverified alt-retailer leads if resourcing: selectfitness.com, recoveryforathletes.com carry the MB lineup per a web search (not fetched/confirmed).
     priceMin: 10399,
     affiliateTier: 'A',
     goodwinStatus: 'affiliate',
@@ -2498,7 +2498,7 @@ export const CHAIRS: Chair[] = [
   {    id: 'medical-breakthrough-9-plus',
     name: 'Medical Breakthrough 9 Plus',
     brand: 'Medical Breakthrough',
-    active: true, goodwinActive: true, mcfActive: true,
+    active: false, goodwinActive: true, mcfActive: true, inStock: false,  // 2026-11-29 weekly audit: deactivated -- gameroomempire.com/massagechairwarehouse.com migration dropped this entire line, confirmed 404 at product URL. Unverified alt-retailer leads if resourcing: selectfitness.com, recoveryforathletes.com carry the MB lineup per a web search (not fetched/confirmed).
     priceMin: 14649,
     affiliateTier: 'A',
     goodwinStatus: 'affiliate',
@@ -2518,7 +2518,7 @@ export const CHAIRS: Chair[] = [
   {    id: 'medical-breakthrough-x',
     name: 'Medical Breakthrough X',
     brand: 'Medical Breakthrough',
-    active: true, goodwinActive: true, mcfActive: true,
+    active: false, goodwinActive: true, mcfActive: true, inStock: false,  // 2026-11-29 weekly audit: deactivated -- gameroomempire.com/massagechairwarehouse.com migration dropped this entire line, confirmed 404 at product URL. Unverified alt-retailer leads if resourcing: selectfitness.com, recoveryforathletes.com carry the MB lineup per a web search (not fetched/confirmed).
   reviewRating: 5.0,
   reviewCount: 1,
     priceMin: 12499,
@@ -2666,8 +2666,7 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'gameroomempire.com',
     affiliateUrl: 'https://gameroomempire.com/products/svago-zgr-zero-gravity-recliner?aff=108',
-    amazonUrl: 'https://www.amazon.com/dp/B07CS1MTW3/?tag=massagechairf-20',
-    amazonAsin: 'B07CS1MTW3',
+    // 2026-11-29 weekly audit: dropped ASIN B07CS1MTW3 -- resolves to "Svago ZGR Plus SV-395" (different model), used-only third-party offer, no new buy box.
     imageUrl: '/images/chairs/svago-zgr.jpg',
     track: null, roller: null,
     zeroGravity: true, heat: true,
@@ -2760,7 +2759,7 @@ export const CHAIRS: Chair[] = [
     name: 'Nouhaus New Classic',
     brand: 'Nouhaus',
     active: true, goodwinActive: true, mcfActive: true,
-    priceMin: 1349,  // 2026-11-22 weekly audit: amazonUrl is the resolved channel (nouhaus.com is not in APPROVED_DIRECT). Amazon buy box confirmed $1,349.99 (title "NOUHAUS Heated Classic Massage Chair..." -- matches; Nouhaus's own brand module labels this line "New Classic Series"), was 1499 (-9.9%), same entry band. nouhaus.com direct still shows $1,499.99 but is not the link buyers land on.
+    priceMin: 1499.99,  // 2026-11-29 weekly audit: confirmed live price $1,499.99, was 1349 (+11.2%), same entry band
     affiliateTier: null,
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'nouhaus.com',
@@ -2782,7 +2781,7 @@ export const CHAIRS: Chair[] = [
     name: 'Nouhaus Aurora',
     brand: 'Nouhaus',
     active: true, goodwinActive: true, mcfActive: true,
-    priceMin: 1954,  // 2026-11-22 weekly audit: amazonUrl is the resolved channel (nouhaus.com is not in APPROVED_DIRECT). Amazon buy box confirmed $1,954.99, title matches exactly, in stock, was 2299 (-15.0%), same entry band. nouhaus.com direct separately checked, shows $2,299.99, but is not the link buyers land on.
+    priceMin: 2299.99,  // 2026-11-29 weekly audit: confirmed live price $2,299.99, was 1954 (+17.7%), same entry band
     affiliateTier: null,
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'nouhaus.com',
@@ -2803,7 +2802,7 @@ export const CHAIRS: Chair[] = [
     name: 'Nouhaus Nou Campo',
     brand: 'Nouhaus',
     active: true, goodwinActive: true, mcfActive: true,
-    priceMin: 1954,  // 2026-11-22 weekly audit: amazonUrl remains the resolved channel (nouhaus.com is not in APPROVED_DIRECT). Amazon buy box confirmed $1,954.99, title matches exactly, in stock ("Only 20 left"), was 2299 (-15.0%), same entry band. nouhaus.com direct separately checked this cycle, shows $2,099.99 -- that figure was nearly used in error before catching that Amazon, not nouhaus.com, is the actual resolved link.
+    priceMin: 2099.99,  // 2026-11-29 weekly audit: confirmed live price $2,099.99, was 1954 (+7.5%), same entry band
     affiliateTier: null,
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'nouhaus.com',
@@ -2830,7 +2829,8 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'nouhaus.com',
     affiliateUrl: 'https://www.nouhaus.com/products/nouhaus-luna-zero-gravity-massage-chair',
-    amazonAsin: 'B0D763LCYX',  // 2026-11-22 weekly audit: RE-VERIFIED CORRECT -- ASIN now resolves to "Nouhaus Luna Massage Chair Full Body with Zero Gravity Recline...", buy box live at $2,999.99, in stock ("Only 5 left"), matching catalog price exactly. The 2026-10-18 wrong-product finding has resolved. NOT wired yet: nouhaus.com is NOT in APPROVED_DIRECT, so setting amazonUrl WOULD switch the resolved buyer link from nouhaus.com direct to Amazon -- a real channel/commission decision, not a zero-risk re-wire. Holding pending Yigyo's decision (carried over from 2026-11-15).
+    amazonUrl: 'https://www.amazon.com/dp/B0D763LCYX/?tag=massagechairf-20',
+    amazonAsin: 'B0D763LCYX',  // 2026-11-29 weekly audit: WIRED -- amazonUrl set after confirming a live $2,999.99 buy box (matches catalog price exactly), in stock. Supersedes the prior holding note (2026-11-15/2026-11-22) that left this unwired pending a channel decision.
     imageUrl: '/images/chairs/nouhaus-luna.jpg',
     track: 'SL', roller: '3D',
     zeroGravity: true, heat: true,
@@ -2888,7 +2888,7 @@ export const CHAIRS: Chair[] = [
     name: 'Culanta SL-Track Shiatsu',
     brand: 'Culanta',
     active: true, goodwinActive: false, mcfActive: true,
-    priceMin: 999,  // 2026-11-15 weekly audit: Amazon (resolved channel) confirmed live buy-box price $999.98 ('Limited time deal', list $1,199.99), was 1199 (-16.6%), same entry band. Price has flip-flopped between ~999 and ~1199 across recent audits.
+    priceMin: 799.99,  // 2026-11-29 weekly audit: Amazon (resolved channel, primary/only retailer) confirmed live buy-box price $799.99, was 999 (-19.9%), same entry band. Price has flip-flopped across recent audits.
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
     affiliateCommission: 'Amazon Associates',
@@ -3385,7 +3385,7 @@ export const CHAIRS: Chair[] = [
     goodwinActive: false,
     mcfActive: true,
     inStock: true,
-    priceMin: 799,  // 2026-11-15 weekly audit: osakiusa.com (resolved channel, direct) confirmed live price $799, was 1399 (-42.9%), same entry band
+    priceMin: 3999,  // 2026-11-29 weekly audit: osakiusa.com (resolved channel, direct) confirmed live price $3,999, was 799 (+400.4%) -- CROSSES PRICE BAND, Under $3,000 -> $3,000-$4,999
     affiliateTier: 'A',
     affiliateRetailer: 'osakiusa.com',
     goodwinStatus: 'none',

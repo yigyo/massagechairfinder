@@ -340,16 +340,6 @@ export const BEST_MEMBERSHIP: Record<string, BestMembership[]> = {
       slug: "petite-buyers"
     }
   ],
-  "medical-breakthrough-6": [
-    {
-      label: "Best Massage Chairs for Arthritis (2026): 4D Roller + Heat",
-      slug: "arthritis"
-    },
-    {
-      label: "Best Massage Chairs for Seniors (2026): 6 Zero Gravity + Heat Picks",
-      slug: "seniors"
-    }
-  ],
   "ogawa-og6400": [
     {
       label: "6 Best Massage Chairs for Office Workers",

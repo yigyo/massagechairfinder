@@ -11,7 +11,6 @@ export const metadata: Metadata = {
 }
 
 const PICK_IDS = [
-  "medical-breakthrough-6",
   "kahuna-hm-078",
   "rockertech-bliss",
   "kyota-yugana-m780",
@@ -25,10 +24,6 @@ interface Editorial {
 }
 
 const EDITORIAL: Record<string, Editorial> = {
-  "medical-breakthrough-6": {
-    label: "Best value pick for arthritis",
-    why: "The Medical Breakthrough 6 is the strongest entry point for arthritic buyers in the $3,000-$4,999 band. L-track coverage extends under the seat to address hip and sacroiliac joint arthritis, the most common complaint among buyers over 60. The 4D roller provides the depth control needed to keep pressure gentle on days when joint sensitivity is higher. Heat, zero gravity, and body scanning are all included. The 300 lb weight capacity and published spec set make it a lower-risk purchase. For buyers whose primary arthritis location is the lower back and hips, this is the starting recommendation.",
-  },
   "kahuna-hm-078": {
     label: "Best space-saving option for arthritis",
     why: "The Kahuna HM-078 brings SL-track 4D coverage to buyers with room constraints and a higher weight requirement. At 350 lbs capacity with space-saving recline, it handles more body types than most chairs in its price tier. The heat coverage extends to the lumbar and leg areas, which is relevant for buyers with lower-limb arthritis and circulation concerns. The SL-track covers neck through glutes in one pass, which is useful for buyers with cervical arthritis who need upper and lower coverage from a single session. Voice control reduces the interaction complexity for buyers who find remote controls difficult to manage.",
@@ -59,7 +54,7 @@ interface Faq {
 const FAQS: Faq[] = [
   {
     q: "What is the best massage chair for arthritis?",
-    a: "It depends on budget and where the arthritis is located. The Medical Breakthrough 6 is the strongest entry point in the $3,000-$4,999 band for hip and lower-back arthritis. The Osaki OS-Pro Maestro LE 2.0 covers the fullest range, from neck through glutes, for buyers with arthritis in multiple areas. The Kahuna HM-078 and Ogawa Master Drive DUO LE confirm the highest weight capacities, at 350 and 320 lbs.",
+    a: "It depends on budget and where the arthritis is located. The Osaki OS-Pro Maestro LE 2.0 covers the fullest range, from neck through glutes, for buyers with arthritis in multiple areas. The Kahuna HM-078 and Ogawa Master Drive DUO LE confirm the highest weight capacities, at 350 and 320 lbs.",
   },
   {
     q: "Do massage chairs help with arthritis pain?",
@@ -269,7 +264,7 @@ export default function BestArthritisPage() {
       <div className="bg-white border border-sand rounded-xl p-6 mb-10 max-w-2xl">
         <h2 className="text-xl font-serif font-semibold text-navy mb-3">How to narrow from here</h2>
         <p className="text-charcoal leading-relaxed mb-3">
-          Start with where your arthritis is located. Hip and sacroiliac joint pain requires L-track or SL-track coverage. The Medical Breakthrough 6 ($3,000-$4,999) is the entry L-track pick; the Kyota Yugana M780 ($5,000-$7,999) is the premium L-track for petite and older buyers. For full-spine plus glute coverage, any SL-track pick on this list works.
+          Start with where your arthritis is located. Hip and sacroiliac joint pain requires L-track or SL-track coverage. The Kyota Yugana M780 ($5,000-$7,999) is the premium L-track for petite and older buyers. For full-spine plus glute coverage, any SL-track pick on this list works.
         </p>
         <p className="text-charcoal leading-relaxed mb-3">
           If weight capacity matters, the Kahuna HM-078 (350 lbs) and Ogawa Master Drive DUO LE (320 lbs) cover the highest range. If room size is a constraint, the Kahuna HM-078 and RockerTech Bliss both offer space-saving recline.

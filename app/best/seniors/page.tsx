@@ -13,7 +13,6 @@ export const metadata: Metadata = {
 const PICK_IDS = [
   "kyota-genki-m380",
   "inner-balance-jin-2",
-  "medical-breakthrough-6",
   "amamedics-hilux-4d",
   "human-touch-laevo-zg",
   "kyota-yugana-m780",
@@ -32,10 +31,6 @@ const EDITORIAL: Record<string, Editorial> = {
   "inner-balance-jin-2": {
     label: "Best space-saving option",
     why: "The Jin 2.0 fits within 2 inches of the wall, which matters for seniors who are working with smaller rooms or placing the chair in a bedroom rather than a dedicated space. SL-track coverage, three-stage zero gravity, 300-lb capacity. The upgrade from the original Jin adds deeper recline and a more refined program set. Straightforward controls without unnecessary complexity. In the $3,000-$4,999 band, it is the most practical SL-track chair in the catalog for buyers prioritizing ease of placement.",
-  },
-  "medical-breakthrough-6": {
-    label: "Best 4D roller at the mid-range",
-    why: "Medical Breakthrough chairs are built around the premise that therapeutic quality should not require an ultra-premium budget. The MB6 delivers 4D roller depth, heat, stretch, full body scanning, and a 300-lb capacity in the $3,000-$4,999 band. L-track coverage includes the lower back and glutes. The four-dimensional roller movement allows slower, more deliberate passes, which is preferable for buyers with sensitive joints or chronic pain conditions where the intensity of a 2D roller is too jarring. Strong warranty terms back the purchase.",
   },
   "amamedics-hilux-4d": {
     label: "Best for persistent joint and back pain",
@@ -276,7 +271,7 @@ export default function BestSeniorsPage() {
       <div className="bg-white border border-sand rounded-xl p-6 mb-10 max-w-2xl">
         <h2 className="text-xl font-serif font-semibold text-navy mb-3">How to narrow from here</h2>
         <p className="text-charcoal leading-relaxed mb-3">
-          If the main concern is chronic lower back or hip pain, the Genki M380 (entry to upper-mid, depending on the current promotion), Medical Breakthrough 6 (mid-range), or Kyota Yugana M780 (upper-mid) are all L-track chairs that cover the glutes. Any of the SL-track picks also cover that range. If the pain is primarily upper back and neck, any chair on this list works.
+          If the main concern is chronic lower back or hip pain, the Genki M380 (entry to upper-mid, depending on the current promotion) or Kyota Yugana M780 (upper-mid) are all L-track chairs that cover the glutes. Any of the SL-track picks also cover that range. If the pain is primarily upper back and neck, any chair on this list works.
         </p>
         <p className="text-charcoal leading-relaxed mb-3">
           If pressure sensitivity is the concern, start at the lowest intensity setting on any roller chair before building up over multiple sessions. If roller pressure is not tolerable regardless of intensity, the Human Touch Laevo ZG is the right category. It is not a compromise; it is a different tool for a different need.

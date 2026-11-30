@@ -39,13 +39,6 @@ const COMPARISONS = [
     summary: 'The i9 Max Plus is Made in USA, has L-track and zero gravity, and is the lower-priced of the two. The MAK1 has no zero gravity and an S-track. A clear case for most buyers.',
   },
   {
-    slug: 'medical-breakthrough-x-vs-medical-breakthrough-8-plus',
-    chairA: 'Medical Breakthrough X',
-    chairB: 'Medical Breakthrough 8 Plus',
-    tier: 'Premium to ultra-premium tier',
-    summary: 'Same L-track 4D engine, same 300 lb rating, one price band apart. The 8 Plus adds an open-foot design and costs less. The X is the flagship.',
-  },
-  {
     slug: 'amamedics-hilux-4d-vs-titan-pro-vigor-4d',
     chairA: 'AmaMedics Hilux 4D',
     chairB: 'Titan Pro-Vigor 4D',
@@ -65,20 +58,6 @@ const COMPARISONS = [
     chairB: 'RockerTech Sensation 4D',
     tier: '$5,000-$7,999',
     summary: 'Both SL-track 4D, closely priced. The Sensation adds TrueFit body scanning and dual reflexology foot rollers. The YUKON prioritizes precision pressure control.',
-  },
-  {
-    slug: 'medical-breakthrough-6-vs-kahuna-hm-078',
-    chairA: 'Medical Breakthrough 6',
-    chairB: 'Kahuna HM-078 Hubot 4D',
-    tier: '$3,000-$4,999',
-    summary: 'An L-track 4D vs an SL-track 4D, closely priced in the $3,000-$4,999 band. The MB6 covers glutes and hips. The HM-078 adds space-saving recline, foot rollers, and a 350 lb weight capacity.',
-  },
-  {
-    slug: 'rockertech-bliss-vs-medical-breakthrough-6-plus',
-    chairA: 'RockerTech Bliss',
-    chairB: 'Medical Breakthrough 6 Plus',
-    tier: '$5,000-$7,999',
-    summary: 'Same price, same L-track 4D. The Bliss adds Zero Wall Fit space-saving and reflexology foot rollers. The MB6 Plus adds stretch programs and a confirmed 300 lb capacity.',
   },
   {
     slug: 'ogawa-og6400-vs-titan-pro-vigor-4d',

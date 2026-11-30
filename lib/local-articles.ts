@@ -1122,8 +1122,6 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <p><strong>OHCO</strong> occupies the ultra-premium tier with the M.8 NEO LE ($12,000 and up), one of the highest-priced chairs in the US market. It is positioned alongside Panasonic and JPMedics for buyers with no ceiling on budget.</p>
 
-<p><strong>Medical Breakthrough</strong> is a direct-to-consumer brand with a broad catalog spanning the mid through ultra-premium tiers across ten models. The brand markets aggressively and backs its chairs with strong warranty terms. The naming convention (Medical Breakthrough 6, 7, 8, 9, X) maps loosely to feature tier. Worth evaluating in the upper-mid through premium tiers where their models compete with Osaki and Infinity mid-range options.</p>
-
 <p><strong>Positive Posture</strong> offers the Brio Sport ($8,000-$11,999) and Brio Plus ($5,000-$7,999), both targeting the premium tier with a focus on posture and spinal alignment. The brand has a strong physical therapy partnership background.</p>
 
 <p><strong>Svago</strong> straddles the line between zero gravity recliners and light massage chairs. The ZGR (Under $3,000) and Newton ($3,000-$4,999) are not heavy-duty massage chairs in the same sense as an SL-track system: they are zero gravity recliners with massage functions. Relevant for buyers who want the zero gravity positioning benefit at a lower price than a full massage chair delivers.</p>
@@ -1134,7 +1132,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <p><strong>Inner Balance</strong> covers the entry to mid-range with the Jin (Under $3,000) and Jin 2.0 ($3,000-$4,999). Reasonable options in the entry-to-mid tier.</p>
 
-<p>Smaller brand entries in the catalog also include Relaxe, Cozzia, RockerTech, Ador, Ergotec, Ceragem, and Theramedic. These brands have limited catalog depth or newer US market presence. Evaluate specific models on their own merits rather than treating brand as a quality proxy in this tier.</p>
+<p>Smaller brand entries in the catalog also include Relaxe, RockerTech, Ador, Ergotec, and Ceragem. These brands have limited catalog depth or newer US market presence. Evaluate specific models on their own merits rather than treating brand as a quality proxy in this tier.</p>
 
 <h2>Checking a brand's actual service record before you buy</h2>
 
@@ -1392,7 +1390,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <p>Basic resistive heating uses an electric coil to warm the area, similar in principle to an electric blanket. Most chairs from the entry through mid tiers use this method. It is effective for surface warming and for reducing muscle guarding, but it does not penetrate deeply into muscle tissue on its own.</p>
 
-<p>Some chairs use far-infrared heat technology, which is associated with deeper tissue penetration. The Luraco i9 Max Plus ($8,000-$11,999) is marketed specifically as a medical-grade massage chair, and its heat application is part of that positioning. For buyers with specific therapeutic goals rather than general daily use, the distinction between surface and infrared heat is worth investigating with the specific brand.</p>
+<p>Some chairs use far-infrared heat technology, which is associated with deeper tissue penetration. The Luraco i9 Max Plus ($12,000 and up) is marketed specifically as a medical-grade massage chair, and its heat application is part of that positioning. For buyers with specific therapeutic goals rather than general daily use, the distinction between surface and infrared heat is worth investigating with the specific brand.</p>
 
 <p>Coverage area is the second variable most buyers overlook. Some chairs heat a narrow band along the lumbar spine. Others heat a broader section of the back. Neither the product page description nor the spec sheet typically quantifies this, so the most reliable signal is confirmation from buyers who own the specific chair and have used it for the condition you have. Verified user reports on heat coverage are more useful than marketing descriptions.</p>
 
@@ -3055,7 +3053,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <h2>Which Chairs Have the Best Heat Systems</h2>
 
-<p>At the entry level, most chairs include basic lumbar heat. The implementation varies significantly. Chairs from Synca Wellness and Nouhaus in this range generally have well-positioned lumbar elements. Medical Breakthrough chairs across their lineup include heat as standard.</p>
+<p>At the entry level, most chairs include basic lumbar heat. The implementation varies significantly. Chairs from Synca Wellness and Nouhaus in this range generally have well-positioned lumbar elements.</p>
 
 <p>In the mid-range, look for chairs that specify heated rollers or multi-zone heat. The AmaMedics Hilux 4D, RockerTech Bliss, and Kahuna HM-078 all include heat as a meaningful part of their feature set, not just a checkbox.</p>
 
@@ -3267,9 +3265,9 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <h2>Best Chairs for Arthritis</h2>
 
-<p>At the mid-range, the Medical Breakthrough 6 and RockerTech Bliss offer good 4D pressure control with heat and zero gravity. For buyers who also need to confirm weight capacity, the Kahuna HM-078 supports 350 lbs and includes space-saving recline.</p>
+<p>At the mid-range, the RockerTech Bliss offers good 4D pressure control with heat and zero gravity. For buyers who also need to confirm weight capacity, the Kahuna HM-078 supports 350 lbs and includes space-saving recline.</p>
 
-<p>For buyers whose arthritis is primarily in the hips and lower back, L-track chairs (Medical Breakthrough 6, Kyota Yugana M780) provide better glute and hip coverage than SL-track chairs, which helps with sacroiliac joint arthritis and hip OA.</p>
+<p>For buyers whose arthritis is primarily in the hips and lower back, L-track chairs such as the Kyota Yugana M780 provide better glute and hip coverage than SL-track chairs, which helps with sacroiliac joint arthritis and hip OA.</p>
 
 <p>The <a href="/best/arthritis">best massage chairs for arthritis</a> page covers specific model recommendations with editorial notes on arthritis-relevant features. Use the <a href="/finder">chair finder</a> and select "gentle" pressure preference to see the chairs with the widest low-end pressure range.</p>
     `,
@@ -3372,7 +3370,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <p>A quality warranty for a mid-to-high-end massage chair (mid tier and up) should include at minimum: 3 years on rollers and mechanisms, 2 years on electrical components, and labor included in both. Anything shorter than this on rollers suggests the manufacturer does not have confidence in their own mechanism quality.</p>
 
-<p>The best warranties in the category provide 3-5 years on all mechanical and electrical components with labor included. Medical Breakthrough chairs, some Infinity models, and Synca Wellness chairs tend to have strong warranty terms relative to their price tier. Always confirm current warranty terms directly with the retailer before purchasing, manufacturers update their terms and what you see on a review site may not reflect current coverage.</p>
+<p>The best warranties in the category provide 3-5 years on all mechanical and electrical components with labor included. Some Infinity models and Synca Wellness chairs tend to have strong warranty terms relative to their price tier. Always confirm current warranty terms directly with the retailer before purchasing, manufacturers update their terms and what you see on a review site may not reflect current coverage.</p>
 
 <h2>In-Home Service vs Depot Repair</h2>
 
@@ -5096,7 +5094,7 @@ C-tactile afferents fire maximally to slow stroking in the <strong>1 to 10 cm pe
 
 <p>Teens at or above 4'8" who weigh at least 80 to 100 pounds can use most adult chairs, with two caveats. The shoulder rollers need to drop low enough to reach their actual shoulders, which is what body scanning is for. And the pressure should be set to the chair's lowest setting on early sessions, working up only if the teen tolerates it. Even fit teens have less back muscle than the average adult user the chair was tuned for.</p>
 
-<p>For a family where a parent over 6 feet and a teen at 5'0" both use the chair, the right pick is the same kind of chair that works for couples with a wide size gap: a chair with a confirmed minimum at or below 5'0" and AI body scanning. The <a href="/chairs/luraco-theater-sofy">Luraco Theater Sofy</a>, confirmed 5'0" to 6'5" with AI scanning, fits this pattern in the mid-tier. The <a href="/chairs/luraco-i9-max-plus">Luraco i9 Max Plus</a> fits it at the premium tier. The <a href="/chairs/amamedics-hilux-4d">AmaMedics Hilux 4D</a> at 4'11" to 6'7" fits it for households with even shorter teen users.</p>
+<p>For a family where a parent over 6 feet and a teen at 5'0" both use the chair, the right pick is the same kind of chair that works for couples with a wide size gap: a chair with a confirmed minimum at or below 5'0" and AI body scanning. The <a href="/chairs/luraco-theater-sofy">Luraco Theater Sofy</a>, confirmed 5'0" to 6'5" with AI scanning, fits this pattern in the mid-tier. The <a href="/chairs/luraco-i9-max-plus">Luraco i9 Max Plus</a> fits it at the ultra-premium tier. The <a href="/chairs/amamedics-hilux-4d">AmaMedics Hilux 4D</a> at 4'11" to 6'7" fits it for households with even shorter teen users.</p>
 
 <h2>Don't buy this chair if anyone in the household is...</h2>
 
@@ -12009,9 +12007,9 @@ Massage raises serotonin, the substrate the body converts to melatonin, supplyin
 
 <h3>Physician involvement in development</h3>
 
-<p>Some brands describe their chairs as developed with doctors, chiropractors, or physical therapists. <a href="/brands/medical-breakthrough">Medical Breakthrough</a> builds its entire identity on this, framing its lineup around pain reduction, posture, and sleep.</p>
+<p>Some brands describe their chairs as developed with doctors, chiropractors, or physical therapists. A few build their entire identity on this, framing the whole lineup around pain reduction, posture, and sleep.</p>
 
-<p>The limitation is that credentialing language is not spec disclosure, and the two often move in opposite directions. Most Medical Breakthrough models do not publish a track type at all, which is the single most consequential specification for whether a chair reaches the part of your back that hurts. A chair can be developed alongside a physician and still leave you unable to tell whether its rollers travel past your tailbone.</p>
+<p>The limitation is that credentialing language is not spec disclosure, and the two often move in opposite directions. A listing can lean on physician language and never state a track type, which is the single most consequential specification for whether a chair reaches the part of your back that hurts. A chair can be developed alongside a physician and still leave you unable to tell whether its rollers travel past your tailbone.</p>
 
 <h3>Published clinical research</h3>
 
@@ -12055,7 +12053,7 @@ Massage raises serotonin, the substrate the body converts to melatonin, supplyin
 
 <details><summary><strong>Can a massage chair be prescribed or covered by insurance?</strong></summary><p>Massage chairs are not prescribed as medical devices. Some buyers use pre-tax funds toward one under specific circumstances, which is covered separately in our guide to <a href="/learn/hsa-fsa-massage-chairs">HSA and FSA funds for a massage chair</a>. Insurance reimbursement is not standard.</p></details>
 
-<details><summary><strong>Which brands market themselves as medical?</strong></summary><p>Medical Breakthrough builds its brand identity on physician collaboration. Luraco publishes clinical research on its flagship and positions it for therapeutic and healthcare settings. Both brand profiles set out what is and is not documented.</p></details>
+<details><summary><strong>Which brands market themselves as medical?</strong></summary><p>Several brands lean on physician-collaboration language in their marketing. Luraco publishes clinical research on its flagship and positions it for therapeutic and healthcare settings, and its brand profile sets out what is and is not documented. Treat any medical claim as something to check against the published specs.</p></details>
 
 <details><summary><strong>Do clinics use consumer massage chairs?</strong></summary><p>Chairs placed in clinical and commercial settings are usually chosen for durability, weight capacity, and warranty rather than for a medical designation. They are frequently the same models sold to households.</p></details>
 
