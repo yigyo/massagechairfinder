@@ -2806,7 +2806,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
     excerpt: 'Start here before your first session. The right starting intensity, session length, and positioning make the difference between a chair you use daily and one you stop using after a week.',
     order: 32,
     publishedAt: '2026-05-03',
-    updatedAt: '2026-11-11',
+    updatedAt: '2026-11-30',
     body: `
 <p>Most buyers spend weeks choosing a massage chair and about three minutes learning how to use it. That is backwards. The way you set up your first few sessions shapes whether the chair becomes a daily habit or a piece of furniture you feel vaguely guilty about.</p>
 
@@ -2901,6 +2901,20 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
   <li><strong>Airbags and foot rollers</strong> turn up, down, or off separately from the back massage.</li>
 </ul>
 
+<h3>Full, Partial and Fixed Point: what the roller range buttons do</h3>
+
+<p>Most remotes have a button that sets how much of your back the rollers travel over, and the labels differ by brand. They usually come in three settings:</p>
+
+<ul>
+  <li><strong>Full</strong> runs the rollers along the whole track, from the neck down to wherever the track ends (the lower back on an S-track, under the seat on an L-track or SL-track).</li>
+  <li><strong>Partial</strong> (sometimes Section or Area) confines the rollers to a band of your back, a few inches above and below a point you choose with the up and down arrows. Use it when one region, say the lower back, needs the time and the rest does not.</li>
+  <li><strong>Fixed Point</strong> (sometimes Spot or Point) parks the rollers in one place and works only that spot. It is the most intense of the three because the pressure never moves, so start it at low intensity and keep it short.</li>
+</ul>
+
+<p><strong>Width</strong> is separate from range. It moves the two rollers closer together or further apart, usually in three steps. Narrow works the muscles right beside the spine; wide reaches out toward the shoulder blades. If a technique feels like it is pressing on the spine itself, widen it before you lower the intensity.</p>
+
+<p>Many chairs also end a session on their own after a set time, often around 15 minutes. That is a timer, not a fault; the section above on why a chair stops after 15 minutes covers how to run longer.</p>
+
 <p>If the chair has a body scan, run it once at the start so the rollers map to your spine before the program begins. After a week you will reach for the same three or four controls without thinking, and the rest of the remote stops mattering. A genuinely overwhelming remote is worth flagging before you buy; the <a href="/finder">chair finder</a> factors ease of use into its matches, and the <a href="/buyers-guide">buyer's guide</a> covers what to look for.</p>
 
 <h2>What to Expect in the First Week</h2>
@@ -2974,6 +2988,9 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 <p>Need help matching a chair to your specific pain profile? The <a href="/finder">chair finder</a> asks about your symptoms, body type, and pressure preferences to match you to models that fit your situation.</p>
 
 <h2>Frequently Asked Questions</h2>
+
+<h3>What is the difference between Partial and Fixed Point on a massage chair?</h3>
+<p>Partial keeps the rollers moving within one section of your back, such as the shoulders or the lower back. Fixed Point stops them in a single spot and works only there, which makes it much more intense. Start Fixed Point at the lowest intensity and use it for a few minutes at a time; for general tension, Partial is the gentler choice. <a href="/learn/massage-chairs-for-lower-back-pain">Massage chairs for lower back pain</a> covers which track reaches the area you are targeting.</p>
 
 <h3>Why is my back sore after using a massage chair?</h3>
 <p>Mild soreness in the first few sessions is normal and usually fades within a day, the same way a new workout leaves you tender. If it lasts longer than 24 hours or gets worse, the intensity is set too high. Lower the roller pressure first, then shorten the session, then check that you are seated all the way back so the rollers land correctly.</p>
