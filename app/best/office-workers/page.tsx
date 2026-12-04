@@ -43,7 +43,7 @@ const EDITORIAL: Record<string, Editorial> = {
   },
   "osaki-os-pro-maestro-le": {
     label: "Best full-coverage pick for office workers",
-    why: "Desk workers who carry tension in the neck, shoulders, mid-back, lower back, and hips simultaneously need a chair that can address the whole chain in a single session. The Osaki OS-Pro Maestro LE 2.0's SL-track 4D roller with full upper-body airbag coverage addresses this more thoroughly than any other chair in the premium tier. The airbag system compresses the shoulders and upper arms in patterns that relieve the tension that accumulates from typing and mousing, while the roller works the spine from neck to glutes. For the office worker with total-body tension, the Maestro is the single-chair solution.",
+    why: "Desk workers who carry tension in the neck, shoulders, mid-back, lower back, and hips simultaneously need a chair that can address the whole chain in a single session. The Osaki OS-Pro Maestro LE's SL-track 4D roller with full upper-body airbag coverage addresses this more thoroughly than any other chair in the premium tier. The airbag system compresses the shoulders and upper arms in patterns that relieve the tension that accumulates from typing and mousing, while the roller works the spine from neck to glutes. For the office worker with total-body tension, the Maestro is the single-chair solution.",
   },
   "synca-wellness-kurodo": {
     label: "Best premium pick for office workers",

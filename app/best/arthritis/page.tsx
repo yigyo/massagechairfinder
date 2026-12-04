@@ -42,7 +42,7 @@ const EDITORIAL: Record<string, Editorial> = {
   },
   "osaki-os-pro-maestro-le": {
     label: "Best full-body arthritis coverage",
-    why: "The Maestro LE 2.0 is the right choice for arthritic buyers whose symptoms extend beyond the lower back into the upper back, neck, and shoulders. The SL-track 4D roller covers the full spine from neck through glutes, and the shoulder and upper body airbag system provides compression therapy across the areas where cervical and upper thoracic arthritis is felt. The body scanning system adjusts per session, which is useful for buyers whose shoulder and spine position varies with daily pain levels. In the $8,000-$11,999 band, with broad feature coverage and a strong brand support network, this is the most comprehensive arthritis option in the catalog.",
+    why: "The Maestro LE is the right choice for arthritic buyers whose symptoms extend beyond the lower back into the upper back, neck, and shoulders. The SL-track 4D roller covers the full spine from neck through glutes, and the shoulder and upper body airbag system provides compression therapy across the areas where cervical and upper thoracic arthritis is felt. The body scanning system adjusts per session, which is useful for buyers whose shoulder and spine position varies with daily pain levels. In the $8,000-$11,999 band, with broad feature coverage and a strong brand support network, this is the most comprehensive arthritis option in the catalog.",
   },
 }
 
@@ -54,7 +54,7 @@ interface Faq {
 const FAQS: Faq[] = [
   {
     q: "What is the best massage chair for arthritis?",
-    a: "It depends on budget and where the arthritis is located. The Osaki OS-Pro Maestro LE 2.0 covers the fullest range, from neck through glutes, for buyers with arthritis in multiple areas. The Kahuna HM-078 and Ogawa Master Drive DUO LE confirm the highest weight capacities, at 350 and 320 lbs.",
+    a: "It depends on budget and where the arthritis is located. The Osaki OS-Pro Maestro LE covers the fullest range, from neck through glutes, for buyers with arthritis in multiple areas. The Kahuna HM-078 and Ogawa Master Drive DUO LE confirm the highest weight capacities, at 350 and 320 lbs.",
   },
   {
     q: "Do massage chairs help with arthritis pain?",

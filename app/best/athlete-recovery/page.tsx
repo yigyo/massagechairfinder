@@ -43,7 +43,7 @@ const EDITORIAL: Record<string, Editorial> = {
   },
   "osaki-os-pro-maestro-le": {
     label: "Best full-body recovery at this tier",
-    why: "The Maestro LE 2.0 combines SL-track 4D roller coverage with serious upper-body airbag work and a refined body scanning system that adjusts per session. For athletes who train upper body as well as lower body, the shoulder, arm, and upper back airbag coverage provides compression therapy across the full training zone. 260-lb capacity. The 4D roller depth range on the Maestro is among the widest in the SL-track category, making it effective for both light recovery sessions and deeper tissue work. In the $8,000-$11,999 band, it is the strongest full-body coverage option at this price point.",
+    why: "The Maestro LE combines SL-track 4D roller coverage with serious upper-body airbag work and a refined body scanning system that adjusts per session. For athletes who train upper body as well as lower body, the shoulder, arm, and upper back airbag coverage provides compression therapy across the full training zone. 260-lb capacity. The 4D roller depth range on the Maestro is among the widest in the SL-track category, making it effective for both light recovery sessions and deeper tissue work. In the $8,000-$11,999 band, it is the strongest full-body coverage option at this price point.",
   },
   "infinity-genesis-max": {
     label: "Best premium L-track recovery chair",

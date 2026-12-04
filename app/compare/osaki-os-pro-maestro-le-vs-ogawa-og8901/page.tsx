@@ -7,7 +7,7 @@ import { pageOpenGraph } from '@/lib/seo'
 export const metadata: Metadata = {
   alternates: { canonical: "https://www.massagechairfinder.com/compare/osaki-os-pro-maestro-le-vs-ogawa-og8901" },
   openGraph: pageOpenGraph("https://www.massagechairfinder.com/compare/osaki-os-pro-maestro-le-vs-ogawa-og8901"),
-  title: 'Osaki Maestro LE 2.0 vs Ogawa OG-8901: SL-Track 4D',
+  title: 'Osaki Maestro LE vs Ogawa OG-8901: SL-Track 4D',
   description: 'Two premium SL-track 4D chairs around $9,000. The Maestro LE adds AI body scanning; the OG-8901 adds a dual roller system, a 320 lb capacity, and near-zero wall clearance. Here is the full comparison.',
 }
 
@@ -35,7 +35,7 @@ export default function MaestroLeVsOg8901Page() {
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Osaki Maestro LE 2.0 vs Ogawa OG-8901: SL-Track 4D",
+              "name": "Osaki Maestro LE vs Ogawa OG-8901: SL-Track 4D",
               "item": "https://www.massagechairfinder.com/compare/osaki-os-pro-maestro-le-vs-ogawa-og8901"
             }
           ]
@@ -45,11 +45,11 @@ export default function MaestroLeVsOg8901Page() {
       <nav className="text-sm text-warm-gray mb-6">
         <Link href="/compare" className="hover:text-gold">Compare</Link>
         <span className="mx-2">/</span>
-        <span>Osaki OS-Pro Maestro LE 2.0 vs Ogawa Master Drive DUO LE (OG-8901)</span>
+        <span>Osaki OS-Pro Maestro LE vs Ogawa Master Drive DUO LE (OG-8901)</span>
       </nav>
 
       <h1 className="text-4xl font-serif mb-4">
-        Osaki OS-Pro Maestro LE 2.0 vs Ogawa Master Drive DUO LE (OG-8901): The Premium SL-Track 4D Decision
+        Osaki OS-Pro Maestro LE vs Ogawa Master Drive DUO LE (OG-8901): The Premium SL-Track 4D Decision
       </h1>
 
       <p className="text-warm-gray text-lg mb-8">
@@ -59,9 +59,9 @@ export default function MaestroLeVsOg8901Page() {
       <div className="grid grid-cols-2 gap-4 mb-10">
         <div className="text-center">
           <div className="rounded-lg overflow-hidden bg-white border border-sand mb-3" style={{ aspectRatio: '4/3' }}>
-            <Image src="/images/chairs/osaki-os-pro-maestro-le-2-0.jpg" alt="Osaki OS-Pro Maestro LE 2.0 massage chair" width={400} height={300} className="w-full h-full object-contain p-4" />
+            <Image src="/images/chairs/osaki-os-pro-maestro-le-2-0.jpg" alt="Osaki OS-Pro Maestro LE massage chair" width={400} height={300} className="w-full h-full object-contain p-4" />
           </div>
-          <p className="text-sm font-semibold text-navy">Osaki OS-Pro Maestro LE 2.0</p>
+          <p className="text-sm font-semibold text-navy">Osaki OS-Pro Maestro LE</p>
           <p className="text-sm text-charcoal">$8,000-$11,999</p>
         </div>
         <div className="text-center">
@@ -76,7 +76,7 @@ export default function MaestroLeVsOg8901Page() {
       <div className="mb-10 rounded-lg p-5" style={{ background: 'rgba(209,128,62,0.06)', border: '1px solid rgba(209,128,62,0.25)' }}>
         <p className="text-xs font-medium uppercase tracking-wider mb-3" style={{ color: '#D1803E' }}>Quick verdict</p>
         <p className="text-charcoal">
-          Pick the <strong>OG-8901</strong> if body fit or room placement is the constraint: it carries a 320 lb weight rating, reclines within an inch of the wall, and runs a dual roller system on a 53-inch track. Pick the <strong>Maestro LE 2.0</strong> if you want Osaki AI body scanning and are within a 260 lb capacity and a standard wall gap. Both deliver a premium 4D SL-track massage; the differences are practical, not about massage quality.
+          Pick the <strong>OG-8901</strong> if body fit or room placement is the constraint: it carries a 320 lb weight rating, reclines within an inch of the wall, and runs a dual roller system on a 53-inch track. Pick the <strong>Maestro LE</strong> if you want Osaki AI body scanning and are within a 260 lb capacity and a standard wall gap. Both deliver a premium 4D SL-track massage; the differences are practical, not about massage quality.
         </p>
       </div>
 
@@ -86,7 +86,7 @@ export default function MaestroLeVsOg8901Page() {
           <thead>
             <tr className="bg-navy text-white">
               <th className="text-left p-3 font-medium">Spec</th>
-              <th className="text-left p-3 font-medium">Maestro LE 2.0</th>
+              <th className="text-left p-3 font-medium">Maestro LE</th>
               <th className="text-left p-3 font-medium">OG-8901</th>
             </tr>
           </thead>
@@ -128,7 +128,7 @@ export default function MaestroLeVsOg8901Page() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
         <div className="card" style={{ borderTop: '3px solid #1C2331' }}>
-          <h2 className="text-xl font-serif font-semibold text-navy mb-3">Choose the Maestro LE 2.0 if:</h2>
+          <h2 className="text-xl font-serif font-semibold text-navy mb-3">Choose the Maestro LE if:</h2>
           <ul className="text-charcoal space-y-2 text-sm list-none p-0">
             <li className="flex items-baseline gap-2"><span className="text-navy">&#8250;</span><span>You want AI body scanning that tailors the roller path</span></li>
             <li className="flex items-baseline gap-2"><span className="text-navy">&#8250;</span><span>Everyone using it is comfortably under 260 lbs</span></li>
@@ -136,7 +136,7 @@ export default function MaestroLeVsOg8901Page() {
             <li className="flex items-baseline gap-2"><span className="text-navy">&#8250;</span><span>You prefer the Osaki retailer and support network</span></li>
           </ul>
           <div className="mt-4">
-            <a href={affiliateUrlById('osaki-os-pro-maestro-le')} className="inline-block bg-navy text-white text-sm font-medium px-4 py-2 rounded transition-colors hover:opacity-90">Shop the Maestro LE 2.0</a>
+            <a href={affiliateUrlById('osaki-os-pro-maestro-le')} className="inline-block bg-navy text-white text-sm font-medium px-4 py-2 rounded transition-colors hover:opacity-90">Shop the Maestro LE</a>
           </div>
         </div>
         <div className="card" style={{ borderTop: '3px solid #2E7D6F' }}>
@@ -167,7 +167,7 @@ export default function MaestroLeVsOg8901Page() {
       <div className="border-t border-sand pt-8">
         <h3 className="text-lg font-serif mb-3 text-navy">Learn more</h3>
         <div className="flex flex-wrap gap-3 text-sm">
-          <Link href="/chairs/osaki-os-pro-maestro-le" className="text-bronze hover:text-gold">Osaki OS-Pro Maestro LE 2.0 full review</Link>
+          <Link href="/chairs/osaki-os-pro-maestro-le" className="text-bronze hover:text-gold">Osaki OS-Pro Maestro LE full review</Link>
           <span className="text-warm-gray">|</span>
           <Link href="/chairs/ogawa-og8901" className="text-bronze hover:text-gold">Ogawa Master Drive DUO LE 4D+3D (OG-8901) full review</Link>
           <span className="text-warm-gray">|</span>

@@ -42,7 +42,7 @@ const EDITORIAL: Record<string, Editorial> = {
   },
   'osaki-os-pro-maestro-le': {
     label: 'Premium pick',
-    why: 'The Maestro LE 2.0 is the premium-band choice for buyers who want the full feature set and intend to keep the chair a long time. 4D rollers, SL-track, body scanning, heat, and a foot module buyers repeatedly single out as exceptional, which matters more than it sounds: the strongest evidence for massage and mood runs through sustained pressure on the foot. Folds to 5 inches from the wall. One caveat worth taking seriously for this use case, straight from buyer feedback: the 4D rollers are genuinely strong, so start at low intensity and work up rather than down.',
+    why: 'The Maestro LE is the premium-band choice for buyers who want the full feature set and intend to keep the chair a long time. 4D rollers, SL-track, body scanning, heat, and a foot module buyers repeatedly single out as exceptional, which matters more than it sounds: the strongest evidence for massage and mood runs through sustained pressure on the foot. Folds to 5 inches from the wall. One caveat worth taking seriously for this use case, straight from buyer feedback: the 4D rollers are genuinely strong, so start at low intensity and work up rather than down.',
   },
 }
 

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const COMPARISONS = [
   {
     slug: 'osaki-os-pro-maestro-le-vs-ogawa-og8901',
-    chairA: 'Osaki OS-Pro Maestro LE 2.0',
+    chairA: 'Osaki OS-Pro Maestro LE',
     chairB: 'Ogawa Master Drive DUO LE (OG-8901)',
     tier: '$8,000-$11,999',
     summary: 'Two premium SL-track 4D chairs around $9,000. The Maestro LE adds AI body scanning; the OG-8901 adds a 320 lb rating, a dual roller system, and near-zero wall clearance.',
@@ -48,7 +48,7 @@ const COMPARISONS = [
   {
     slug: 'kyota-yugana-m780-vs-osaki-os-pro-maestro-le',
     chairA: 'Kyota Yugana M780 4D',
-    chairB: 'Osaki OS-Pro Maestro LE 2.0',
+    chairB: 'Osaki OS-Pro Maestro LE',
     tier: 'Upper-mid to premium tier',
     summary: 'An upper-mid-tier L-track vs a premium-tier SL-track. The Yugana fits petite buyers to 4\'8" and needs 2 inches of wall clearance. The Maestro adds full SL coverage.',
   },

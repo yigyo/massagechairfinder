@@ -7,7 +7,7 @@ import { pageOpenGraph } from '@/lib/seo'
 export const metadata: Metadata = {
   alternates: { canonical: "https://www.massagechairfinder.com/compare/kyota-yugana-m780-vs-osaki-os-pro-maestro-le" },
   openGraph: pageOpenGraph("https://www.massagechairfinder.com/compare/kyota-yugana-m780-vs-osaki-os-pro-maestro-le"),
-  title: 'Kyota Yugana M780 vs Osaki Maestro LE 2.0',
+  title: 'Kyota Yugana M780 vs Osaki Maestro LE',
   description: 'The Yugana M780 is L-track in the upper-mid tier with a 2-inch wall clearance. The Maestro LE is SL-track a price tier higher with broader upper-body airbag coverage. Here is how to choose between them.',
 }
 
@@ -35,7 +35,7 @@ export default function YuganaVsMaestroPage() {
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Kyota Yugana M780 vs Osaki Maestro LE 2.0",
+              "name": "Kyota Yugana M780 vs Osaki Maestro LE",
               "item": "https://www.massagechairfinder.com/compare/kyota-yugana-m780-vs-osaki-os-pro-maestro-le"
             }
           ]
@@ -49,7 +49,7 @@ export default function YuganaVsMaestroPage() {
       </nav>
 
       <h1 className="text-4xl font-serif mb-4">
-        Kyota Yugana M780 4D vs Osaki OS-Pro Maestro LE 2.0: Premium 4D Showdown
+        Kyota Yugana M780 4D vs Osaki OS-Pro Maestro LE: Premium 4D Showdown
       </h1>
 
       <p className="text-warm-gray text-lg mb-8">
@@ -76,12 +76,12 @@ export default function YuganaVsMaestroPage() {
           <div className="rounded-lg overflow-hidden bg-white border border-sand mb-3" style={{ aspectRatio: '4/3' }}>
             <Image
               src="https://cdn.shopify.com/s/files/1/0727/1609/1700/files/OS_PRO_MaestroLE_Beige_1Large.jpg"
-              alt="Osaki OS-Pro Maestro LE 2.0 massage chair"
+              alt="Osaki OS-Pro Maestro LE massage chair"
               width={400} height={300}
               className="w-full h-full object-contain p-4"
             />
           </div>
-          <p className="text-sm font-semibold text-navy">Osaki OS-Pro Maestro LE 2.0</p>
+          <p className="text-sm font-semibold text-navy">Osaki OS-Pro Maestro LE</p>
           <p className="text-sm text-charcoal">$8,000-$11,999</p>
         </div>
       </div>
@@ -92,7 +92,7 @@ export default function YuganaVsMaestroPage() {
           The <strong>Yugana M780</strong> is the better value and the right call for
           buyers with space constraints, petite buyers (confirmed to 4&apos;8&quot;), or
           anyone whose lower back pain extends into the glutes and wants maximum roller
-          depth at a lower price. The <strong>Maestro LE 2.0</strong> earns its premium
+          depth at a lower price. The <strong>Maestro LE</strong> earns its premium
           for buyers who need full SL-track coverage from neck to glutes, broader upper-body
           airbag work, and weigh 260 lbs or under.
         </p>
@@ -105,7 +105,7 @@ export default function YuganaVsMaestroPage() {
             <tr className="bg-navy text-white">
               <th className="text-left p-3 font-medium">Spec</th>
               <th className="text-left p-3 font-medium">Kyota Yugana M780 4D</th>
-              <th className="text-left p-3 font-medium">Osaki Maestro LE 2.0</th>
+              <th className="text-left p-3 font-medium">Osaki Maestro LE</th>
             </tr>
           </thead>
           <tbody>
@@ -152,7 +152,7 @@ export default function YuganaVsMaestroPage() {
 
       <h2 className="text-2xl font-serif mb-3">The Maestro LE&apos;s upper-body advantage</h2>
       <p className="text-charcoal mb-6">
-        The Maestro LE 2.0 combines SL-track coverage with a broader airbag system that
+        The Maestro LE combines SL-track coverage with a broader airbag system that
         covers the shoulders, upper arms, and hands more extensively than the Yugana.
         For buyers who carry significant desk-work tension in the upper back and shoulder
         complex alongside lower back pain, the combination of SL-track roller reach and
@@ -175,7 +175,7 @@ export default function YuganaVsMaestroPage() {
           </div>
         </div>
         <div className="card" style={{ borderTop: '3px solid #2E7D6F' }}>
-          <h2 className="text-xl font-serif font-semibold text-teal mb-3">Choose the Maestro LE 2.0 if:</h2>
+          <h2 className="text-xl font-serif font-semibold text-teal mb-3">Choose the Maestro LE if:</h2>
           <ul className="text-charcoal space-y-2 text-sm list-none p-0">
             <li className="flex items-baseline gap-2"><span className="text-teal">›</span><span>You have both upper and lower back pain and need full SL-track coverage</span></li>
             <li className="flex items-baseline gap-2"><span className="text-teal">›</span><span>Shoulder and upper arm airbag compression is a priority</span></li>
@@ -183,7 +183,7 @@ export default function YuganaVsMaestroPage() {
             <li className="flex items-baseline gap-2"><span className="text-teal">›</span><span>Strong domestic service support is important for your purchase decision</span></li>
           </ul>
           <div className="mt-4">
-            <a href={affiliateUrlById('osaki-os-pro-maestro-le')} className="inline-block bg-teal text-white text-sm font-medium px-4 py-2 rounded transition-colors hover:opacity-90">Shop the Maestro LE 2.0</a>
+            <a href={affiliateUrlById('osaki-os-pro-maestro-le')} className="inline-block bg-teal text-white text-sm font-medium px-4 py-2 rounded transition-colors hover:opacity-90">Shop the Maestro LE</a>
           </div>
         </div>
       </div>
@@ -206,7 +206,7 @@ export default function YuganaVsMaestroPage() {
         <div className="flex flex-wrap gap-3 text-sm">
           <Link href="/chairs/kyota-yugana-m780" className="text-bronze hover:text-gold">Kyota Yugana M780 4D full review</Link>
           <span className="text-warm-gray">|</span>
-          <Link href="/chairs/osaki-os-pro-maestro-le" className="text-bronze hover:text-gold">Osaki OS-Pro Maestro LE 2.0 full review</Link>
+          <Link href="/chairs/osaki-os-pro-maestro-le" className="text-bronze hover:text-gold">Osaki OS-Pro Maestro LE full review</Link>
           <span className="text-warm-gray">|</span>
           <Link href="/brands/kyota" className="text-bronze hover:text-gold">About Kyota</Link>
           <span className="text-warm-gray">|</span>

@@ -39,7 +39,7 @@ const EDITORIAL: Record<string, Editorial> = {
   },
   "osaki-os-pro-maestro-le": {
     label: "Best premium pick for an upscale studio",
-    why: "The OS-Pro Maestro LE 2.0 is the premium recovery chair for a boutique wellness studio or a clinic that markets its amenities. SL-track 4D rollers, AI body scanning, heat, full-body stretch, and calf and foot massage deliver a complete recovery session, and a 4.7 rating across 19 reviews backs the build. A space-saving recline keeps a large chair workable in a treatment room.",
+    why: "The OS-Pro Maestro LE is the premium recovery chair for a boutique wellness studio or a clinic that markets its amenities. SL-track 4D rollers, AI body scanning, heat, full-body stretch, and calf and foot massage deliver a complete recovery session, and a 4.7 rating across 19 reviews backs the build. A space-saving recline keeps a large chair workable in a treatment room.",
   },
   "daiwa-legacy-4": {
     label: "Best for the widest range of member heights",
@@ -305,7 +305,7 @@ export default function BestGymsWellnessPage() {
           If your members skew tall or heavy, the Kyota Genki M380 (confirmed to 6'5\", 330 lbs), Daiwa Legacy 4 (4'8\" to 6'6\"), or Osaki OS-Pro 4D DuoMax (330 lbs) are the confirmed-capacity options. Match the chair to the largest athlete who will realistically use it.
         </p>
         <p className="text-charcoal leading-relaxed">
-          For a boutique studio or clinic that markets its amenities, the Osaki OS-Pro Maestro LE 2.0 ($8,000-$11,999) is the premium recovery pick. The{" "}
+          For a boutique studio or clinic that markets its amenities, the Osaki OS-Pro Maestro LE ($8,000-$11,999) is the premium recovery pick. The{" "}
           <Link href="/finder" className="text-bronze hover:text-gold transition-colors">chair finder</Link>{" "}
           narrows by body fit, feature priority, and budget if you are matching a chair to a specific use.
         </p>

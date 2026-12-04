@@ -270,7 +270,7 @@ export const CHAIRS: Chair[] = [
 
   {
     id: 'osaki-os-pro-maestro-le',
-    name: 'Osaki OS-Pro Maestro LE 2.0',
+    name: 'Osaki OS-Pro Maestro LE',
     brand: 'Osaki',
     active: true, goodwinActive: true, mcfActive: true,
     priceMin: 8999,
@@ -283,6 +283,7 @@ export const CHAIRS: Chair[] = [
     amazonAsin: 'B08B1SBH8R',
     imageUrl: '/images/chairs/osaki-os-pro-maestro-le-2-0.jpg',
     goodwinLookupKey: 'osaki os-pro maestro',
+    aiNotes: "Name corrected 2026-12-04 from 'OS-Pro Maestro LE 2.0' to 'OS-Pro Maestro LE'. The affiliate link (osakimassagechair.com/products/osaki-os-pro-maestro-le) and the brand store (https://osakiusa.com/products/osaki-os-pro-maestro-le) both title this product Osaki OS-Pro Maestro LE at 8999, in stock in Black, Brown and Beige. osakiusa.com separately sells an Osaki 4D Maestro LE 2.0 (handle osaki-maestro-le-2) at 7999, which is NOT this row and is not in the catalog. Price and link unchanged.",
     goodwinImageUrl: 'https://cdn.shopify.com/s/files/1/0661/9758/5995/files/osaki-os-pro-maestro-massage-chair.webp?v=1776836390',
     track: 'SL', roller: '4D',
     weightCapacityLbs: 260,
@@ -3604,7 +3605,7 @@ export const CHAIRS: Chair[] = [
     reviewRating: 4.67,
     reviewCount: 6,
     reviewSource: 'osakiusa.com',
-    aiNotes: 'Verified 2026-09-17 against the brand product page https://osakiusa.com/products/osaki-os-pro-maestro-4d. Listed at 8999 with no discount. Listing bullets state, verbatim and in full: 4D Massage Mechanism, Heated Back Roller, Computerized Body Scanning, SL-Track, 8 Auto Programs and 6 Massage Styles, Space Saving Technology, Zero Gravity Reclining, Deep Calf Kneading, Convenient Shortcut Panel, Surround Sound Bluetooth Speakers. Zero gravity stage count is NOT stated and is omitted. Heat is recorded from Heated Back Roller, which is back-roller heat rather than the lumbar pad heat most chairs in this catalog use. Foot massage is NOT claimed in the bullets and is omitted. Weight capacity, user height range, track length in inches and wall clearance are NOT stated and are omitted. Warranty on the listing is 5 Year, 3 Years Full Service plus an additional 2 Years Parts, which is the longest coverage of any Osaki entry here. Review rating 4.67 from 6 reviews (4 five-star, 2 four-star) and the brand collection listing agrees at 4.67 from 6. This is a DIFFERENT chair from the Osaki OS-Pro Maestro LE 2.0 already in the catalog; keep the two distinct. Strong search demand: osaki os-4d pro maestro massage chair carries 720 monthly US searches and osaki os-pro maestro massage chair 140, with ranking pages averaging only 1.2 to 5.9 backlinks.',
+    aiNotes: 'Verified 2026-09-17 against the brand product page https://osakiusa.com/products/osaki-os-pro-maestro-4d. Listed at 8999 with no discount. Listing bullets state, verbatim and in full: 4D Massage Mechanism, Heated Back Roller, Computerized Body Scanning, SL-Track, 8 Auto Programs and 6 Massage Styles, Space Saving Technology, Zero Gravity Reclining, Deep Calf Kneading, Convenient Shortcut Panel, Surround Sound Bluetooth Speakers. Zero gravity stage count is NOT stated and is omitted. Heat is recorded from Heated Back Roller, which is back-roller heat rather than the lumbar pad heat most chairs in this catalog use. Foot massage is NOT claimed in the bullets and is omitted. Weight capacity, user height range, track length in inches and wall clearance are NOT stated and are omitted. Warranty on the listing is 5 Year, 3 Years Full Service plus an additional 2 Years Parts, which is the longest coverage of any Osaki entry here. Review rating 4.67 from 6 reviews (4 five-star, 2 four-star) and the brand collection listing agrees at 4.67 from 6. This is a DIFFERENT chair from the Osaki OS-Pro Maestro LE already in the catalog; keep the two distinct. Strong search demand: osaki os-4d pro maestro massage chair carries 720 monthly US searches and osaki os-pro maestro massage chair 140, with ranking pages averaging only 1.2 to 5.9 backlinks.',
   },
 
   // 2026-11-07 catalog discovery: osakiusa.com Titan backfill batch 3
