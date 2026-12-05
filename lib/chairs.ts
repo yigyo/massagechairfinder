@@ -523,6 +523,7 @@ export const CHAIRS: Chair[] = [
     weightCapacityLbs: 285,
     zeroGravity: true, heat: true, liftAssist: true,
     vibrationOnly: true,
+    seoDescriptionOverride: "Human Touch Laevo ZG Massage Chair review: vibration therapy (not rollers), zero gravity, heat, lift assist. $3,000-$4,999. Full specs, fit, and our verdict.",
     reviewRating:      4.9,
     reviewCount:       150,
     reviewSource:      "humantouch.com",
