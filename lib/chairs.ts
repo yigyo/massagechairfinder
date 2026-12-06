@@ -446,7 +446,7 @@ export const CHAIRS: Chair[] = [
     name: 'Infinity Genesis Max 4D',
     brand: 'Infinity',
     active: true, goodwinActive: true, mcfActive: true,
-    priceMin: 9299,  // 2026-11-15 weekly audit: massagechairstore.com (resolved channel, direct) confirmed live price $9,299 ('originally $12,999'), was 8699 (+6.9%), same band. Price has flip-flopped between 8699 and 9299 across recent audits -- worth a closer look if it keeps oscillating.
+    priceMin: 8699,  // 2026-12-06 weekly audit: massagechairstore.com confirmed live price $8,699, was 9299 (-6.5%), same band. Continues to oscillate between 8699 and 9299 each cycle -- likely a recurring promo toggle, not a real catalog error; flagging again for owner awareness.
     affiliateTier: 'A',
     affiliateRetailer: 'massagechairstore.com',
     affiliateCommission: '5-10% (Impact)',
@@ -1247,10 +1247,10 @@ export const CHAIRS: Chair[] = [
     active: true, goodwinActive: true, mcfActive: true,
     priceMin: 4799,  // 2026-11-15 weekly audit: primemassagechairs.com (resolved channel, direct) confirmed live sale price $4,799 (page's own 'original' $6,999 also != old catalog value), was 5999 (-20%), crossed upper-mid -> mid band
     affiliateTier: 'A',
-    affiliateRetailer: 'primemassagechairs.com',
-    affiliateCommission: 'Prime Massage Chairs referral program',
+    affiliateRetailer: 'massagechairs.com',  // switched from primemassagechairs.com 2026-12-06
+    affiliateCommission: 'unknown -- verify commission terms with massagechairs.com',  // 2026-12-06 weekly audit: primemassagechairs.com/products/panasonic-maf1-massage-chair now serves the wrong page (Panasonic collection listing MAK1/MAN1 only, no MAF1) -- broken deep link, not a 404. Confirmed MAF1 still live and correctly priced ($4,799, exact match) at massagechairs.com. Switched affiliateUrl there.
     goodwinStatus: 'none',
-    affiliateUrl: 'https://www.primemassagechairs.com/products/panasonic-maf1-massage-chair',
+    affiliateUrl: 'https://www.massagechairs.com/products/panasonic-maf1-massage-chair',
     imageUrl: '/images/chairs/panasonic-maf1.jpg',
     goodwinLookupKey: 'panasonic maf1',
     goodwinImageUrl: 'https://www.primemassagechairs.com/cdn/shop/files/Panasonic-MAF1-Massage-Chair-in-Midnight-Black_700x700.jpg?v=1717195461',
@@ -3273,7 +3273,7 @@ export const CHAIRS: Chair[] = [
     mcfActive: true,
     priceMin: 4999,
     affiliateTier: 'A',
-    affiliateRetailer: 'amazon.com',
+    affiliateRetailer: 'gameroomempire.com',  // 2026-12-06 weekly audit: corrected -- affiliateUrl below is gameroomempire.com (redirects to massagechairwarehouse.com), not amazon.com; the amazonUrl field is a secondary/confirmed-correct Amazon link, tracked separately
     affiliateCommission: '(Amazon Associates, tag massagechairf-20)',
     goodwinStatus: 'affiliate',
     affiliateUrl: 'https://gameroomempire.com/products/osaki-os-highpointe-4d-massage-chair?aff=108',
@@ -3494,7 +3494,7 @@ export const CHAIRS: Chair[] = [
     active: true,
     goodwinActive: false,
     mcfActive: true,
-    inStock: true,
+    inStock: false,  // 2026-12-06 weekly audit: confirmed OUT OF STOCK at osakiusa.com (sole retailer; 'Sold out', clearance price 1999 from 5999 original -- classic pre-sellout pattern). No in-stock replacement found at massagechairwarehouse.com, massagechairstore.com, osakimassagechair.com, massagechairheaven.com, titanchair.com, massagechairs.com (non-exhaustive homepage check). CRITICAL watch: may go fully discontinued next cycle.
     priceMin: 1999,
     affiliateTier: 'A',
     affiliateRetailer: 'osakiusa.com',
@@ -3565,7 +3565,7 @@ export const CHAIRS: Chair[] = [
     goodwinActive: false,
     mcfActive: true,
     inStock: true,
-    priceMin: 3299,  // 2026-11-15 weekly audit: osakiusa.com (resolved channel, direct) confirmed live price $3,299, was 3499 (-5.7%), same mid band
+    priceMin: 3499,  // 2026-12-06 weekly audit: osakiusa.com confirmed live price $3,499 (sale from 2026-11-15 expired, reverted to prior level +6.1%), same mid band
     affiliateTier: 'A',
     affiliateRetailer: 'osakiusa.com',
     goodwinStatus: 'none',
