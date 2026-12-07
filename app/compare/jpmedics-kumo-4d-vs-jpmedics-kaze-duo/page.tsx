@@ -179,7 +179,7 @@ export default function KumoVsKazeDuoPage() {
             <li className="flex items-baseline gap-2"><span className="text-teal">›</span><span>You are petite and want a confirmed minimum height. The KaZe Duo publishes 60 inches.</span></li>
           </ul>
           <div className="mt-4">
-            <a href="https://www.massagechairplanet.com/products/jpmedics-kaze-duo-massage-chair" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.wishrockrelaxation.com/products/jpmedics-kaze-duo-massage-chair?aff=47" target="_blank" rel="noopener noreferrer"
               className="inline-block bg-teal text-white text-sm font-medium px-4 py-2 rounded hover:bg-opacity-90 transition-colors">
               Shop the KaZe Duo
             </a>

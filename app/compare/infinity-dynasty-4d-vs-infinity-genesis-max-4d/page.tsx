@@ -196,7 +196,7 @@ export default function DynastyVsGenesisMaxPage() {
             <li className="flex items-baseline gap-2"><span className="text-navy">›</span><span>Body fit certainty matters more to you than price or stretch programs. The Dynasty is the only one of the two with confirmed fit data, and costs more for it.</span></li>
           </ul>
           <div className="mt-4">
-            <a href="https://massagechairstore.com/infinity-dynasty-4d/" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.wishrockrelaxation.com/products/infinity-dynasty-4d-massage-chair?aff=47" target="_blank" rel="noopener noreferrer"
               className="inline-block bg-navy text-white text-sm font-medium px-4 py-2 rounded hover:bg-opacity-90 transition-colors">
               Shop the Dynasty 4D
             </a>

@@ -219,7 +219,7 @@ export default function LuracoVsMAK1Page() {
             <li className="flex items-baseline gap-2"><span className="text-teal">›</span><span>Panasonic brand trust and Japanese engineering heritage matters in your decision.</span></li>
           </ul>
           <div className="mt-4">
-            <a href="https://www.massagechairs.com/products/panasonic-mak1-massage-chair" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.wishrockrelaxation.com/products/panasonic-mak1-massage-chair?aff=47" target="_blank" rel="noopener noreferrer"
               className="inline-block bg-teal text-white text-sm font-medium px-4 py-2 rounded hover:bg-opacity-90 transition-colors">
               Shop the MAK1
             </a>
