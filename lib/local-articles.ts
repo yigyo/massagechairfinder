@@ -1046,7 +1046,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
     excerpt: 'More than 35 massage chair brands are actively selling in the US market. Some share manufacturing facilities under different names. Others have decades of independent engineering behind them. Here is what the brand behind a chair actually tells you about build quality, warranty, and long-term support.',
     order: 6,
     publishedAt: '2026-04-28',
-    updatedAt: '2026-12-04',
+    updatedAt: '2026-12-07',
     body: `<p><strong>The best massage chair brand depends on what you are buying it for.</strong> For massage quality, the Japanese heritage brands (<a href="/brands/panasonic">Panasonic</a>, <a href="/brands/fujiiryoki">Fujiiryoki</a>, <a href="/brands/synca-wellness">Synca</a>, and <a href="/brands/jpmedics">JPMedics</a>) carry the longest engineering track record. For warranty strength and US assembly, <a href="/brands/luraco">Luraco</a> stands apart. For the widest choice of models with US-based support, <a href="/brands/osaki">Osaki</a> and <a href="/brands/infinity">Infinity</a> dominate. For value in the middle of the market, look at Kahuna, AmaMedics, and Kyota. The sections below explain what each brand name actually tells you, and the <a href="/finder">chair finder</a> matches specific chairs to your height, budget, and priorities regardless of the badge.</p>
 
 <p>Brand name is one of the most searched terms in the massage chair category. And one of the least useful shortcuts for most buyers. "Is Osaki a good brand?" and "Is Infinity worth the money?" are questions that sound like they have yes or no answers. They do not. What the brand tells you depends on which model you are looking at, what price range you are shopping in, and what you are optimizing for. This guide explains what the major brands actually represent so that brand becomes a useful filter rather than a confusing variable.</p>
@@ -1144,6 +1144,8 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <p><strong>Infinity and Kyota</strong> share a parent distributor (Infinite Creative Enterprises) and, notably, a clean record: close to the lowest complaint volume of any brand checked, and the rare complaint on file was resolved with a full chair swap rather than a denied claim. In a category where warranty follow-through is one of the most common buyer regrets, a parent company with a genuinely clean three-year complaint history is a real, checkable trust signal rather than marketing language.</p>
 
+<p><strong>A second data source points the same way.</strong> Trustpilot reviews are written by a different mix of owners than BBB complaints, so agreement between the two is worth more than either one alone. As of December 2026, Infinity holds 4.6 out of 5 across 832 Trustpilot reviews and replies to about half of its negative ones, while Daiwa holds 3.8 out of 5 across 203 reviews, with its recent negative reviews mentioning a chair that overheated, intensity that grew stronger over time, and a chair the buyer could not return. That is the same order the complaint records show. Trustpilot has its own blind spots: companies can invite reviews from satisfied buyers, and a brand with a small review count swings on a handful of angry posts. Read the ten most recent one-star reviews for a repeated pattern rather than trusting the headline score.</p>
+
 <p>Two caveats on reading this kind of data. Complaint volume scales loosely with how many chairs a brand actually sells, so a larger catalog shows more complaints in absolute terms even at the same failure rate, which is why the mix matters more than the count. And this is a snapshot as of this writing; company behavior changes, so treat it as a starting point for your own fifteen-minute check at the time you are actually buying, not a permanent verdict.</p>
 
 <h2>How to use brand as a filter, not a destination</h2>
@@ -1153,6 +1155,11 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 <p>If you are still narrowing by use case and budget, the <a href="/finder">chair finder</a> is the faster path. If you already know the track type and price range, the <a href="/best/lower-back-pain">best chairs for lower back pain</a> and the <a href="/learn/track-types">track type guide</a> will help you evaluate specific models within your shortlist.</p>
 
 <h2>Frequently asked questions</h2>
+
+<details>
+<summary><strong>Which massage chair brands have the best customer service?</strong></summary>
+<p>On the public record as of December 2026, Infinity and Kyota, which share the distributor Infinite Creative Enterprises, have the cleanest service history: very few BBB complaints in three years and a 4.6 out of 5 Trustpilot rating across 832 reviews. Daiwa sits in the middle, and Titan and Osaki carry the heaviest complaint volume. The specific model and where you buy it still matter, so run your own fifteen-minute complaint check at the time you buy.</p>
+</details>
 
 <details>
 <summary><strong>What are the best massage chair brands?</strong></summary>
@@ -2806,7 +2813,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
     excerpt: 'Start here before your first session. The right starting intensity, session length, and positioning make the difference between a chair you use daily and one you stop using after a week.',
     order: 32,
     publishedAt: '2026-05-03',
-    updatedAt: '2026-11-30',
+    updatedAt: '2026-12-07',
     body: `
 <p>Most buyers spend weeks choosing a massage chair and about three minutes learning how to use it. That is backwards. The way you set up your first few sessions shapes whether the chair becomes a daily habit or a piece of furniture you feel vaguely guilty about.</p>
 
@@ -2973,11 +2980,39 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <h2>Maintenance Basics</h2>
 
-<p>Wipe down upholstered surfaces monthly with a slightly damp cloth. Most massage chair upholstery is synthetic leather or fabric that degrades with harsh cleaning chemicals. Mild soap and water is all you need.</p>
+<p><strong>A massage chair needs about ten minutes of care a month: wipe the upholstery with a damp cloth and mild soap, keep the roller track and vents free of dust, run a quick listen-and-look check, and lubricate only what the owner's manual tells you to. The one habit that matters most is listening. A new noise is the earliest warning a chair gives, and acting on it while the chair is still under warranty is the difference between a cheap fix and an expensive one.</strong></p>
 
-<p>Keep the chair away from direct sunlight to prevent upholstery fading and cracking. Allow six inches of clearance behind the chair even if it is a space-saving model, to prevent the motor from overheating.</p>
+<h3>Clean the upholstery the gentle way</h3>
 
-<p>Register the warranty when the chair arrives. Most manufacturers require registration within 30 days for the warranty to be valid.</p>
+<p>Wipe upholstered surfaces monthly with a slightly damp cloth. Most massage chair upholstery is synthetic leather or fabric, and both degrade faster under harsh cleaning chemicals than under use. Mild soap and water is all you need. Skip alcohol wipes, bleach, and household degreasers, which dry out synthetic leather and lead to the surface cracking and peeling that owners notice around year three. Dry the surface after cleaning rather than leaving it damp, and pay attention to the headrest and armrests, where skin oils build up first.</p>
+
+<p>Keep the chair away from direct sunlight to prevent fading and cracking, and away from heaters and air vents that dry the material out. If anyone sits in the chair straight from the gym or the pool, a towel over the backrest protects the upholstery from sweat and chlorine. Pet hair belongs on the outside of the chair: hair that works its way into the roller mechanism is one of the standard warranty exclusions covered in our <a href="/learn/massage-chair-warranty-guide">warranty guide</a>.</p>
+
+<h3>Keep dust out of the moving parts</h3>
+
+<p>The roller head travels along a track inside the backrest, and dust on that track wears the roller wheels over time. Vacuum the seams, the gap behind the backrest cover, and any visible vents every month or two with a soft brush attachment. Allow six inches of clearance behind the chair even if it is a space-saving model, so air can move around the motor and it does not run hot. Our <a href="/learn/room-fit">room fit guide</a> covers clearance in more detail if the chair lives in a tight corner.</p>
+
+<h3>Lubrication: follow the manual, not the internet</h3>
+
+<p>Some brands recommend a light application of lubricant to the roller track once a year, and some say the mechanism is sealed and should never be opened by the owner. Those two instructions are both correct for the chairs they were written for, which is exactly why generic advice is risky here. Use the lubricant type and the access points named in your owner's manual and nothing else. If the manual does not mention lubrication, do not open panels to look for something to grease: opening the chair can void the warranty, and the wrong product attracts dust and makes wear worse. When you are unsure, ask the company that handles your service, which our guide to <a href="/learn/who-fixes-your-massage-chair">who fixes your massage chair</a> helps you identify.</p>
+
+<h3>Treat a new noise as an early warning</h3>
+
+<p>Every massage chair makes some mechanical sound: a soft motor hum, the hiss of airbags filling and releasing, a light click when the roller changes direction. What you are listening for is change. A squeak that was not there last month, a knock at the same point in every roller pass, or a sound that gets louder over a few weeks is the chair telling you a part is wearing. Note when it happens (during recline, roller travel, or airbag cycles) and how long it has been going on, then contact support while the warranty still covers labor.</p>
+
+<p>Grinding is the exception that should not wait. Stop using the function that grinds and open a claim, because running a grinding gear or track tends to turn a part-level repair into a full assembly replacement. The <a href="/learn/massage-chair-repair-guide">repair guide</a> walks through grinding noises and the other named faults, from a dead remote to a blown fuse, with the first check for each.</p>
+
+<h3>A quick monthly check</h3>
+
+<ul>
+<li><strong>Power cord and plug.</strong> Look for kinks or crushing where the cord runs behind or under the chair, especially if the chair reclines toward a wall.</li>
+<li><strong>Surge protection.</strong> Plug the chair into a surge protector. Power surge damage is a common warranty exclusion, and a surge protector costs far less than a mainboard.</li>
+<li><strong>Remote and cable.</strong> Check the remote cable for wear where it enters the armrest, and keep the remote out of the seat where it gets sat on.</li>
+<li><strong>Full program run.</strong> Once a month, run one full automatic program and listen through recline, roller travel, and every airbag zone.</li>
+<li><strong>Humidity.</strong> Keep the chair out of damp basements, sunrooms, and spaces near pools, where moisture affects both the electronics and the metal frame.</li>
+</ul>
+
+<p>Register the warranty when the chair arrives. Most manufacturers require registration within 30 days for the warranty to be valid, and a registered chair with a dated note of when a noise started is a much easier claim than an unregistered one. Care habits like these are a large part of <a href="/learn/how-long-do-massage-chairs-last">how long a massage chair lasts</a>. If you are still choosing, the <a href="/finder">chair finder</a> matches you to models that fit your body, room, and budget, so the chair you maintain is one you will actually use.</p>
 
 <h2>The Most Common Mistakes</h2>
 
@@ -3015,6 +3050,12 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <h3>Is it normal for a massage chair to hurt even at the lowest setting?</h3>
 <p>For the first week or two, sometimes, particularly on a 3D or 4D chair whose lowest depth is still firm. A folded towel between your back and the backrest takes the edge off while your muscles adapt. If the chair still hurts at its gentlest settings after two weeks of short daily sessions, it is stronger than your pressure tolerance and you should use the return window rather than keep pushing.</p>
+
+<h3>How often should you clean a massage chair?</h3>
+<p>Wipe the upholstery with a damp cloth and mild soap about once a month, and vacuum the seams and vents every month or two. Chairs used daily, or used straight after exercise, benefit from a quick wipe of the headrest and armrests every week.</p>
+
+<h3>Do massage chairs need to be lubricated?</h3>
+<p>Some do and some do not. A few brands recommend a light annual application of lubricant to the roller track, while others use sealed mechanisms the owner should never open. Follow your owner's manual exactly, and if it says nothing about lubrication, contact support rather than opening the chair, since opening panels can void the warranty.</p>
 
     `,
   },
