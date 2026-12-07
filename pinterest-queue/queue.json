@@ -124,5 +124,16 @@
     "pin_id": "1090645234839558537",
     "pin_url": "https://www.pinterest.com/pin/1090645234839558537/",
     "posted_at": "2026-11-30T11:19:20Z"
+  },
+  {
+    "id": "S-BRANDSERVICE-2026-12-07",
+    "status": "pending",
+    "board": "brand-profiles",
+    "image": "pinterest-queue/assets/S-BRANDSERVICE-2026-12-07.png",
+    "title": "Which massage chair brands stand behind their warranty?",
+    "description": "Before you buy a massage chair, check how the brand treats owners after something breaks. Public BBB complaint records and Trustpilot ratings rank the big US distributors in the same order. Here is what each record shows and how to run the same fifteen-minute check on any brand.",
+    "link": "https://www.massagechairfinder.com/learn/brands-overview",
+    "campaign": "brand-service",
+    "alt_text": "Woman seated in a brown massage chair by a window under the headline: which massage chair brands stand behind their warranty?"
   }
 ]
