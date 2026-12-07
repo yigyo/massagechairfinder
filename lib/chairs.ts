@@ -276,10 +276,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 8999,
     affiliateTier: 'A',
     affiliateRetailer: 'osakimassagechair.com',
-    affiliateCommission: 'Amazon Associates',  // 2026-10-04: no Osaki/Rakuten program exists (Heath confirmed), earns via Amazon tag only
-    goodwinStatus: 'affiliate',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',  // 2026-10-04: no Osaki/Rakuten program exists (Heath confirmed), earns via Amazon tag only
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
     affiliateUrl: 'https://osakimassagechair.com/products/osaki-os-pro-maestro-le',
-    amazonUrl: 'https://www.amazon.com/dp/B08B1SBH8R/?tag=massagechairf-20',
+    amazonUrl: 'https://www.amazon.com/dp/B08B1SBH8R/',
     amazonAsin: 'B08B1SBH8R',
     imageUrl: '/images/chairs/osaki-os-pro-maestro-le-2-0.jpg',
     goodwinLookupKey: 'osaki os-pro maestro',
@@ -491,7 +491,7 @@ export const CHAIRS: Chair[] = [
     affiliateCommission: '$200 per sale (home grown)',
     goodwinStatus: 'affiliate',
     affiliateUrl: 'https://massagechairstore.com/infinity-circadian-4d-dualflex-massage-chair/',
-    amazonUrl: 'https://www.amazon.com/dp/B0FX5QX7Y4/?tag=massagechairf-20',
+    amazonUrl: 'https://www.amazon.com/dp/B0FX5QX7Y4/',
     amazonAsin: 'B0FX5QX7Y4',
     imageUrl: '/images/chairs/infinity-circadian-4d-dualflex.png',
     goodwinLookupKey: 'infinity circadian',
@@ -869,9 +869,9 @@ export const CHAIRS: Chair[] = [
     affiliateTier: 'A',
     affiliateRetailer: 'massagechairstore.com',
     affiliateCommission: '5-10% (Impact)',
-    goodwinStatus: 'affiliate',  // 2026-11-11: tagged amazonUrl is the live channel, earns today per the scoring.ts invariant
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
     affiliateUrl: 'https://massagechairstore.com/kyota-genki-m380-massage-chair/',
-    amazonUrl: 'https://www.amazon.com/dp/B08T4BXGP3/?tag=massagechairf-20',
+    amazonUrl: 'https://www.amazon.com/dp/B08T4BXGP3/',
     amazonAsin: 'B08T4BXGP3',  // 2026-10-20 browser check: buy box $2,799 (List $4,999), title/model confirmed correct, stable vs. 2026-10-18. 2026-09-20: buy box $2,999. History: no buy box 08-16 and 09-06; if it disappears again drop amazonUrl per the no-buy-box rule.
     imageUrl: '/images/chairs/kyota-genki-m380.jpg',
     goodwinLookupKey: 'kyota genki',
@@ -1005,10 +1005,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 8499,
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
-    goodwinStatus: 'affiliate',
-    affiliateUrl: 'https://www.amazon.com/dp/B0D97TGBYS/?tag=massagechairf-20',  // tagged 2026-06-07; brand search showed no Bodyfriend listings
-    amazonUrl: 'https://www.amazon.com/dp/B0D97TGBYS/?tag=massagechairf-20',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
+    affiliateUrl: 'https://www.amazon.com/dp/B0D97TGBYS/',  // tagged 2026-06-07; brand search showed no Bodyfriend listings
+    amazonUrl: 'https://www.amazon.com/dp/B0D97TGBYS/',
     amazonAsin: 'B0D97TGBYS',  // 2026-11-29: still live, correct product (Falcon XD), still NO Amazon buy box (no featured offer, no price shown). Do not wire amazonUrl until a featured offer returns. 2026-09-27 / 2026-07-13: same finding.
     goodwinLookupKey: 'bodyfriend falcon',
     goodwinImageUrl: 'https://cdn.shopify.com/s/files/1/0661/9758/5995/files/bodyfriend-falcon-massage-chair.jpg?v=1776904610',
@@ -1701,7 +1701,7 @@ export const CHAIRS: Chair[] = [
     affiliateRetailer: 'wishrockrelaxation.com',
     goodwinStatus: 'affiliate',
     affiliateUrl: 'https://www.wishrockrelaxation.com/products/kahuna-dios-6800-6d-massage-chair?aff=47',
-    amazonUrl: 'https://www.amazon.com/dp/B0F4G3FGY2/?tag=massagechairf-20',  // 2026-11-22 weekly audit: RE-VERIFIED CORRECT AND LIVE -- ASIN now resolves to "Kahuna Dios Massage Chair 6D Dual Core Air Roller SL-Track Dios-6800" (title leads with "Kahuna LM6800" but description confirms Dios-6800), buy box live at $3,999, in stock. The 2026-10-18 "dead" finding has resolved. Zero-risk re-wire: wishrockrelaxation.com (APPROVED_DIRECT) remains the resolved buyer link either way -- no priceMin change.
+    amazonUrl: 'https://www.amazon.com/dp/B0F4G3FGY2/',  // 2026-11-22 weekly audit: RE-VERIFIED CORRECT AND LIVE -- ASIN now resolves to "Kahuna Dios Massage Chair 6D Dual Core Air Roller SL-Track Dios-6800" (title leads with "Kahuna LM6800" but description confirms Dios-6800), buy box live at $3,999, in stock. The 2026-10-18 "dead" finding has resolved. Zero-risk re-wire: wishrockrelaxation.com (APPROVED_DIRECT) remains the resolved buyer link either way -- no priceMin change.
     amazonAsin: 'B0F4G3FGY2',
     imageUrl: '/images/chairs/kahuna-dios-6800-6d.jpg',
     track: 'SL', roller: '6D', trackLengthIn: 50,
@@ -1789,7 +1789,7 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateUrl: 'https://www.wishrockrelaxation.com/products/kahuna-dios-7300-7d-massage-chair?aff=47',
     amazonAsin: 'B0F4FP5JHW',
-    amazonUrl: 'https://www.amazon.com/dp/B0F4FP5JHW/?tag=massagechairf-20',  // 2026-11-15 weekly audit: RE-VERIFIED CORRECT -- ASIN now resolves to 'Kahuna SM7300' (Dios-line, 'Visit the Dios Store'), title/brand match confirmed, buy box live at $9,499, in stock. The 2026-10-18 wrong-product finding appears to have been a resolved ASIN hijack. Primary wishrockrelaxation.com (APPROVED_DIRECT) remains the resolved buyer link either way, at $8,999 -- no priceMin change.
+    amazonUrl: 'https://www.amazon.com/dp/B0F4FP5JHW/',  // 2026-11-15 weekly audit: RE-VERIFIED CORRECT -- ASIN now resolves to 'Kahuna SM7300' (Dios-line, 'Visit the Dios Store'), title/brand match confirmed, buy box live at $9,499, in stock. The 2026-10-18 wrong-product finding appears to have been a resolved ASIN hijack. Primary wishrockrelaxation.com (APPROVED_DIRECT) remains the resolved buyer link either way, at $8,999 -- no priceMin change.
     imageUrl: '/images/chairs/kahuna-dios-7300-7d.jpg',
     track: 'SL', roller: '7D',
     zeroGravity: true, heat: true, foot: true, calf: true, aiScanning: true,
@@ -2063,7 +2063,7 @@ export const CHAIRS: Chair[] = [
     priceMin: 1500, priceMax: 2500, priceEstimated: true,
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
     goodwinStatus: 'none',
     affiliateUrl: undefined,
     track: 'SL', roller: '3D',
@@ -2079,7 +2079,7 @@ export const CHAIRS: Chair[] = [
     priceMin: 3000, priceMax: 4500, priceEstimated: true,
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
     goodwinStatus: 'none',
     affiliateUrl: undefined,
     track: 'SL', roller: '4D',
@@ -2095,7 +2095,7 @@ export const CHAIRS: Chair[] = [
     priceMin: 2000, priceMax: 3000, priceEstimated: true,
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
     goodwinStatus: 'none',
     affiliateUrl: undefined,
     track: 'SL', roller: '3D',
@@ -2219,7 +2219,7 @@ export const CHAIRS: Chair[] = [
     affiliateRetailer: 'relaxonchair.com',
     affiliateUrl: 'https://relaxonchair.com/products/mk-v-plus-full-body-massage-chair-black?ref=gxoncaks',
     amazonAsin: 'B07FYRRZGR',
-    amazonUrl: 'https://www.amazon.com/dp/B07FYRRZGR/?tag=massagechairf-20',  // 2026-11-15 weekly audit: RE-VERIFIED CORRECT -- ASIN now resolves to 'RELAXONCHAIR [MK-V Plus...]', title/brand match confirmed, buy box live at $2,499, in stock ('Only 6 left'). The 2026-10-18 wrong-product finding appears to have been a resolved ASIN hijack. Primary relaxonchair.com (APPROVED_DIRECT) remains the resolved buyer link either way -- no priceMin change.
+    amazonUrl: 'https://www.amazon.com/dp/B07FYRRZGR/',  // 2026-11-15 weekly audit: RE-VERIFIED CORRECT -- ASIN now resolves to 'RELAXONCHAIR [MK-V Plus...]', title/brand match confirmed, buy box live at $2,499, in stock ('Only 6 left'). The 2026-10-18 wrong-product finding appears to have been a resolved ASIN hijack. Primary relaxonchair.com (APPROVED_DIRECT) remains the resolved buyer link either way -- no priceMin change.
     imageUrl: '/images/chairs/relax-on-chair-mk-v-plus.jpg',
     track: 'L', roller: null,
     spaceSaving: true, wallClearanceIn: 3.5,
@@ -2285,7 +2285,7 @@ export const CHAIRS: Chair[] = [
     affiliateRetailer: 'relaxonchair.com',
     affiliateUrl: 'https://www.relaxonchair.com/products/yukon-4d-full-body-massage-chair?ref=gxoncaks',
     amazonAsin: 'B08X8Y3PX7',
-    amazonUrl: 'https://www.amazon.com/dp/B08X8Y3PX7/?tag=massagechairf-20',  // 2026-11-15 weekly audit: RE-VERIFIED CORRECT -- ASIN now resolves to 'RELAXONCHAIR [YUKON-4D...]', title/brand match confirmed, buy box live at $6,499, in stock. The 2026-10-18 wrong-product finding appears to have been a resolved ASIN hijack. Primary relaxonchair.com (APPROVED_DIRECT) remains the resolved buyer link either way -- no priceMin change.
+    amazonUrl: 'https://www.amazon.com/dp/B08X8Y3PX7/',  // 2026-11-15 weekly audit: RE-VERIFIED CORRECT -- ASIN now resolves to 'RELAXONCHAIR [YUKON-4D...]', title/brand match confirmed, buy box live at $6,499, in stock. The 2026-10-18 wrong-product finding appears to have been a resolved ASIN hijack. Primary relaxonchair.com (APPROVED_DIRECT) remains the resolved buyer link either way -- no priceMin change.
     imageUrl: '/images/chairs/relax-on-chair-yukon-4d.jpg',
     track: 'SL', roller: '4D',  // 2026-10-18: relaxonchair.com now markets this as "J-Track" (not in our Track enum); keeping SL pending a human spec review.
     zeroGravity: true, heat: true,
@@ -2652,7 +2652,7 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'gameroomempire.com',
     affiliateUrl: 'https://gameroomempire.com/products/svago-lite-2-zero-gravity-recliner?aff=108',
-    amazonUrl: 'https://www.amazon.com/dp/B0CN1S3XV1/?tag=massagechairf-20',
+    amazonUrl: 'https://www.amazon.com/dp/B0CN1S3XV1/',
     amazonAsin: 'B0CN1S3XV1',  // 2026-09-06 browser check: buy box BACK, In Stock $1,499, re-wired. (2026-08-16: no buy box, amazonUrl dropped.)
     imageUrl: '/images/chairs/svago-lite-2.jpg',
     track: null, roller: null,
@@ -2693,7 +2693,7 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'gameroomempire.com',
     affiliateUrl: 'https://gameroomempire.com/products/svago-newton-zero-gravity-recliner?aff=108',
-    amazonUrl: 'https://www.amazon.com/dp/B08PDB3G7H/?tag=massagechairf-20',
+    amazonUrl: 'https://www.amazon.com/dp/B08PDB3G7H/',
     amazonAsin: 'B08PDB3G7H',
     imageUrl: '/images/chairs/svago-newton.jpg',
     track: null, roller: null,
@@ -2771,7 +2771,7 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'nouhaus.com',
     affiliateUrl: 'https://www.nouhaus.com/products/new-classic-massage-chair',
-    amazonUrl: 'https://www.amazon.com/dp/B089RSGH4T/?tag=massagechairf-20',
+    amazonUrl: 'https://www.amazon.com/dp/B089RSGH4T/',
     amazonAsin: 'B089RSGH4T',
     imageUrl: '/images/chairs/nouhaus-new-classic.jpg',
     track: 'SL', roller: null,
@@ -2793,7 +2793,7 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'nouhaus.com',
     affiliateUrl: 'https://www.nouhaus.com/products/nouhaus-aurora-zero-gravity-premium-full-body-electric-massage-chair',
-    amazonUrl: 'https://www.amazon.com/dp/B0GR3YVY13/?tag=massagechairf-20',
+    amazonUrl: 'https://www.amazon.com/dp/B0GR3YVY13/',
     amazonAsin: 'B0GR3YVY13',
     imageUrl: '/images/chairs/nouhaus-aurora.jpg',
     track: 'SL', roller: null,
@@ -2814,7 +2814,7 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'nouhaus.com',
     affiliateUrl: 'https://www.nouhaus.com/products/nouhaus-noucampo-massage-chair',
-    amazonUrl: 'https://www.amazon.com/dp/B0DCYQN2JY/?tag=massagechairf-20',
+    amazonUrl: 'https://www.amazon.com/dp/B0DCYQN2JY/',
     amazonAsin: 'B0DCYQN2JY',
     imageUrl: '/images/chairs/nouhaus-nou-campo.jpg',
     track: 'SL', roller: null,
@@ -2836,7 +2836,7 @@ export const CHAIRS: Chair[] = [
     goodwinStatus: 'affiliate',
     affiliateRetailer: 'nouhaus.com',
     affiliateUrl: 'https://www.nouhaus.com/products/nouhaus-luna-zero-gravity-massage-chair',
-    amazonUrl: 'https://www.amazon.com/dp/B0D763LCYX/?tag=massagechairf-20',
+    amazonUrl: 'https://www.amazon.com/dp/B0D763LCYX/',
     amazonAsin: 'B0D763LCYX',  // 2026-11-29 weekly audit: WIRED -- amazonUrl set after confirming a live $2,999.99 buy box (matches catalog price exactly), in stock. Supersedes the prior holding note (2026-11-15/2026-11-22) that left this unwired pending a channel decision.
     imageUrl: '/images/chairs/nouhaus-luna.jpg',
     track: 'SL', roller: '3D',
@@ -2879,10 +2879,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 1899,  // last confirmed price 2026-09-27 before deactivation
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
-    goodwinStatus: 'affiliate',
-    affiliateUrl: 'https://www.amazon.com/dp/B0FJGWZS5L/?tag=massagechairf-20',
-    amazonUrl: 'https://www.amazon.com/dp/B0FJGWZS5L/?tag=massagechairf-20',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
+    affiliateUrl: 'https://www.amazon.com/dp/B0FJGWZS5L/',
+    amazonUrl: 'https://www.amazon.com/dp/B0FJGWZS5L/',
     amazonAsin: 'B0FJGWZS5L',
     track: 'SL', roller: null,
     zeroGravity: true, heat: true,
@@ -2898,10 +2898,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 799.99,  // 2026-11-29 weekly audit: Amazon (resolved channel, primary/only retailer) confirmed live buy-box price $799.99, was 999 (-19.9%), same entry band. Price has flip-flopped across recent audits.
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
-    goodwinStatus: 'affiliate',
-    affiliateUrl: 'https://www.amazon.com/dp/B0D9HCBZMY/?tag=massagechairf-20',
-    amazonUrl: 'https://www.amazon.com/dp/B0D9HCBZMY/?tag=massagechairf-20',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
+    affiliateUrl: 'https://www.amazon.com/dp/B0D9HCBZMY/',
+    amazonUrl: 'https://www.amazon.com/dp/B0D9HCBZMY/',
     amazonAsin: 'B0D9HCBZMY',
     track: 'SL', roller: null,
     zeroGravity: true,
@@ -2918,10 +2918,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 999,  // last confirmed price 2026-09-20 before deactivation
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
-    goodwinStatus: 'affiliate',
-    affiliateUrl: 'https://www.amazon.com/dp/B0F2FMVT7M/?tag=massagechairf-20',
-    amazonUrl: 'https://www.amazon.com/dp/B0F2FMVT7M/?tag=massagechairf-20',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
+    affiliateUrl: 'https://www.amazon.com/dp/B0F2FMVT7M/',
+    amazonUrl: 'https://www.amazon.com/dp/B0F2FMVT7M/',
     amazonAsin: 'B0F2FMVT7M',
     track: null, roller: null,
     zeroGravity: true,
@@ -2937,10 +2937,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 1499,  // 2026-11-22 weekly audit: Amazon (sole/resolved channel) confirmed live buy-box price $1,499.00, was 1699 (-11.8%), same entry band, no propagation needed.
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
-    goodwinStatus: 'affiliate',
-    affiliateUrl: 'https://www.amazon.com/dp/B0DWMRFHRV/?tag=massagechairf-20',
-    amazonUrl: 'https://www.amazon.com/dp/B0DWMRFHRV/?tag=massagechairf-20',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
+    affiliateUrl: 'https://www.amazon.com/dp/B0DWMRFHRV/',
+    amazonUrl: 'https://www.amazon.com/dp/B0DWMRFHRV/',
     amazonAsin: 'B0DWMRFHRV',
     track: 'SL', roller: '4D', trackLengthIn: 55,
     zeroGravity: true,
@@ -2956,10 +2956,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 1439,  // amazon.com observed 2026-06-07
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
-    goodwinStatus: 'affiliate',
-    affiliateUrl: 'https://www.amazon.com/dp/B0D4DQCW2P/?tag=massagechairf-20',
-    amazonUrl: 'https://www.amazon.com/dp/B0D4DQCW2P/?tag=massagechairf-20',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
+    affiliateUrl: 'https://www.amazon.com/dp/B0D4DQCW2P/',
+    amazonUrl: 'https://www.amazon.com/dp/B0D4DQCW2P/',
     amazonAsin: 'B0D4DQCW2P',
     track: 'SL', roller: null,
     zeroGravity: true, heat: true, calf: true,
@@ -2975,10 +2975,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 1262,  // 2026-11-22 weekly audit: Amazon (sole/resolved channel) confirmed live buy-box price $1,262.55, was 1399 (-9.8%), same entry band, no propagation needed.
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
-    goodwinStatus: 'affiliate',
-    affiliateUrl: 'https://www.amazon.com/dp/B0FNWJ239X/?tag=massagechairf-20',
-    amazonUrl: 'https://www.amazon.com/dp/B0FNWJ239X/?tag=massagechairf-20',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
+    affiliateUrl: 'https://www.amazon.com/dp/B0FNWJ239X/',
+    amazonUrl: 'https://www.amazon.com/dp/B0FNWJ239X/',
     amazonAsin: 'B0FNWJ239X',
     track: 'SL', roller: '4D', trackLengthIn: 55,
     zeroGravity: true, heat: true, aiScanning: true,
@@ -2995,10 +2995,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 2399,  // last confirmed price 2026-07-13 before deactivation
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
-    goodwinStatus: 'affiliate',
-    affiliateUrl: 'https://www.amazon.com/dp/B0D87C16Q8/?tag=massagechairf-20',
-    amazonUrl: 'https://www.amazon.com/dp/B0D87C16Q8/?tag=massagechairf-20',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
+    affiliateUrl: 'https://www.amazon.com/dp/B0D87C16Q8/',
+    amazonUrl: 'https://www.amazon.com/dp/B0D87C16Q8/',
     amazonAsin: 'B0D87C16Q8',
     track: 'SL', roller: '4D', trackLengthIn: 55,
     zeroGravity: true, stretch: true,
@@ -3015,10 +3015,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 1299,  // last confirmed price 2026-10-11 before deactivation
     affiliateTier: 'C',
     affiliateRetailer: 'amazon.com',
-    affiliateCommission: 'Amazon Associates',
-    goodwinStatus: 'affiliate',
-    affiliateUrl: 'https://www.amazon.com/dp/B0GHWHX93Y/?tag=massagechairf-20',
-    amazonUrl: 'https://www.amazon.com/dp/B0GHWHX93Y/?tag=massagechairf-20',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
+    goodwinStatus: 'none',  // 2026-12-05: Amazon Associates account closed (no 3 sales in 180 days); this chair earned only via the Amazon tag
+    affiliateUrl: 'https://www.amazon.com/dp/B0GHWHX93Y/',
+    amazonUrl: 'https://www.amazon.com/dp/B0GHWHX93Y/',
     amazonAsin: 'B0GHWHX93Y',
     track: 'SL', roller: '4D', trackLengthIn: 53.5,
     reviewRating: 4.7, reviewCount: 17, reviewSource: 'amazon.com',
@@ -3274,10 +3274,10 @@ export const CHAIRS: Chair[] = [
     priceMin: 4999,
     affiliateTier: 'A',
     affiliateRetailer: 'gameroomempire.com',  // 2026-12-06 weekly audit: corrected -- affiliateUrl below is gameroomempire.com (redirects to massagechairwarehouse.com), not amazon.com; the amazonUrl field is a secondary/confirmed-correct Amazon link, tracked separately
-    affiliateCommission: '(Amazon Associates, tag massagechairf-20)',
+    affiliateCommission: 'none (Amazon Associates closed 2026-12-05)',
     goodwinStatus: 'affiliate',
     affiliateUrl: 'https://gameroomempire.com/products/osaki-os-highpointe-4d-massage-chair?aff=108',
-    amazonUrl: 'https://www.amazon.com/dp/B0BXPYT8G7/?tag=massagechairf-20',  // 2026-11-22 weekly audit: RE-VERIFIED CORRECT -- this settles a conflict between the 2026-10-18 "wrong product" finding and the 2026-11-15 report's "re-verifies as correct" claim. Fresh check today: title is an exact match ("Osaki OS-Highpointe 4D SL-Track Massage Chair..."), buy box live at $4,999, matching catalog exactly (no price change). The 2026-10-18 wrong-product reading appears to have been either a transient marketplace mix-up or a since-corrected ASIN relisting. Zero-risk re-wire: gameroomempire.com is now confirmed APPROVED_DIRECT (since 2026-11-15), so it remains the resolved buyer link either way.
+    amazonUrl: 'https://www.amazon.com/dp/B0BXPYT8G7/',  // 2026-11-22 weekly audit: RE-VERIFIED CORRECT -- this settles a conflict between the 2026-10-18 "wrong product" finding and the 2026-11-15 report's "re-verifies as correct" claim. Fresh check today: title is an exact match ("Osaki OS-Highpointe 4D SL-Track Massage Chair..."), buy box live at $4,999, matching catalog exactly (no price change). The 2026-10-18 wrong-product reading appears to have been either a transient marketplace mix-up or a since-corrected ASIN relisting. Zero-risk re-wire: gameroomempire.com is now confirmed APPROVED_DIRECT (since 2026-11-15), so it remains the resolved buyer link either way.
     amazonAsin: 'B0BXPYT8G7',
     imageUrl: 'https://gameroomempire.com/cdn/shop/products/3.5HighPointe_Black_695x695_36d32f6e-d5f0-47f2-be2b-b27b2e235a86.jpg?v=1679594000',
     track: 'SL',
