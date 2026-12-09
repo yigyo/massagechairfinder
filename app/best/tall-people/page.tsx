@@ -2,6 +2,7 @@ import { MCF_CHAIRS , priceBand, resolveAffiliateUrl } from '@/lib/chairs'
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { pageOpenGraph } from '@/lib/seo'
+import YouTubeVideo from '@/components/YouTubeVideo'
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://www.massagechairfinder.com/best/tall-people" },
@@ -105,6 +106,18 @@ export default function BestTallPeoplePage() {
     .map(id => MCF_CHAIRS.find(c => c.id === id))
     .filter(Boolean) as typeof MCF_CHAIRS
 
+  const videoSchema = {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: "Best Massage Chair for Tall People: 7 That Confirm 6'5\" and Up",
+    description: "Three checks for a tall buyer (stated maximum height, track type and length, weight capacity) and seven massage chairs whose listings confirm 6 foot 5 inches or more, from the entry band to the ultra-premium band.",
+    thumbnailUrl: "https://i.ytimg.com/vi/j5PnsURidfs/hqdefault.jpg",
+    uploadDate: "2026-12-09",
+    duration: "PT4M36S",
+    contentUrl: "https://www.youtube.com/watch?v=j5PnsURidfs",
+    embedUrl: "https://www.youtube.com/embed/j5PnsURidfs",
+  }
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -129,6 +142,7 @@ export default function BestTallPeoplePage() {
     <div className="section">
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <div className="mb-4">
@@ -321,6 +335,8 @@ export default function BestTallPeoplePage() {
           explains how to evaluate chair dimensions against your proportions before purchasing.
         </p>
       </div>
+
+      <YouTubeVideo id="j5PnsURidfs" title="Best massage chair for tall people: the three checks and seven chairs that confirm 6'5&quot; and up" />
 
       <div className="mb-12 max-w-2xl">
         <h2 className="text-2xl font-serif font-semibold text-navy mb-5">Frequently asked questions</h2>
