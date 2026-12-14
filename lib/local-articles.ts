@@ -1046,7 +1046,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
     excerpt: 'More than 35 massage chair brands are actively selling in the US market. Some share manufacturing facilities under different names. Others have decades of independent engineering behind them. Here is what the brand behind a chair actually tells you about build quality, warranty, and long-term support.',
     order: 6,
     publishedAt: '2026-04-28',
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-14',
     body: `<p><strong>The best massage chair brand depends on what you are buying it for.</strong> For massage quality, the Japanese heritage brands (<a href="/brands/panasonic">Panasonic</a>, <a href="/brands/fujiiryoki">Fujiiryoki</a>, <a href="/brands/synca-wellness">Synca</a>, and <a href="/brands/jpmedics">JPMedics</a>) carry the longest engineering track record. For warranty strength and US assembly, <a href="/brands/luraco">Luraco</a> stands apart. For the widest choice of models with US-based support, <a href="/brands/osaki">Osaki</a> and <a href="/brands/infinity">Infinity</a> dominate. For value in the middle of the market, look at Kahuna, AmaMedics, and Kyota. The sections below explain what each brand name actually tells you, and the <a href="/finder">chair finder</a> matches specific chairs to your height, budget, and priorities regardless of the badge.</p>
 
 <p>Brand name is one of the most searched terms in the massage chair category. And one of the least useful shortcuts for most buyers. "Is Osaki a good brand?" and "Is Infinity worth the money?" are questions that sound like they have yes or no answers. They do not. What the brand tells you depends on which model you are looking at, what price range you are shopping in, and what you are optimizing for. This guide explains what the major brands actually represent so that brand becomes a useful filter rather than a confusing variable.</p>
@@ -1168,7 +1168,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <details>
 <summary><strong>Is Osaki a good brand?</strong></summary>
-<p>Yes, in the specific sense that Osaki backs its products with US-based customer support, reasonable parts availability, and multi-year warranties on structural components. Whether a specific Osaki model is the right chair for your situation depends on the model, your track type requirement, and your budget. Osaki is not a quality guarantee. It is a brand with a reliable track record and a broad enough catalog that most buyers can find a model worth evaluating.</p>
+<p>It depends on what you need from the brand. Osaki has US-based support, a broad catalog from the Under $3,000 band up to the flagship, and multi-year parts warranties on most of the OS-Pro line. Its weak spot is follow-through after a failure: Osaki and Titan, which share a parent company, carry the heaviest complaint volume of the brands checked above, mostly warranty claims refused as wear and tear and repeat repairs. Treat Osaki as a model-by-model decision: buy from a retailer that will handle service, confirm parts and labor terms on that exact model, and read its most recent one-star reviews before you order. The <a href="/brands/osaki">Osaki brand page</a> lists every active Osaki chair by price band.</p>
 </details>
 
 <details>
