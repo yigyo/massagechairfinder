@@ -129,6 +129,12 @@ export default function GoogleAnalytics() {
         strategy="beforeInteractive"
         dangerouslySetInnerHTML={{
           __html: `
+            // Automated browsers (WebDriver, headless Chrome, Lighthouse, crawlers) are not
+            // counted. GA4's built-in bot filter missed them; a 2026-12-15 audit found about
+            // 70% of Direct sessions were scripted. ga-disable is Google's documented opt-out.
+            if (navigator.webdriver === true || /HeadlessChrome|Lighthouse|PhantomJS|bot|crawler|spider/i.test(navigator.userAgent)) {
+              window['ga-disable-${GA4_ID}'] = true;
+            }
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
