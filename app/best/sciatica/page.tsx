@@ -66,7 +66,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "Is zero gravity recline important for sciatica relief?",
-    a: "Yes. Reclining into zero gravity shifts body weight forward and off the lumbar discs and sacral joints, so the roller reaches the decompressed spine more effectively than in an upright seated position. All five chairs on this page include zero gravity.",
+    a: "Yes. Reclining into zero gravity shifts body weight forward and off the lumbar discs and sacral joints, so the roller reaches the decompressed spine more effectively than in an upright seated position. Four of the five chairs on this page include zero gravity; the Ergotec ET-180 Pluto does not, which is its main tradeoff.",
   },
 ]
 
