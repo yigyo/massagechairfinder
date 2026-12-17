@@ -135,12 +135,22 @@ export default function GoogleAnalytics() {
             if (navigator.webdriver === true || /HeadlessChrome|Lighthouse|PhantomJS|bot|crawler|spider/i.test(navigator.userAgent)) {
               window['ga-disable-${GA4_ID}'] = true;
             }
+            // Owner devices: visit any page once with ?mcf_internal=1 and this browser is
+            // tagged traffic_type=internal from then on (?mcf_internal=0 undoes it). GA4's
+            // Internal Traffic data filter drops those hits, whatever network the device is on.
+            var __mcfInternal = false;
+            try {
+              var __q = new URLSearchParams(window.location.search).get('mcf_internal');
+              if (__q === '1') localStorage.setItem('mcf_internal', '1');
+              if (__q === '0') localStorage.removeItem('mcf_internal');
+              __mcfInternal = localStorage.getItem('mcf_internal') === '1';
+            } catch (e) {}
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', '${GA4_ID}', {
-              send_page_view: true
-            });
+            var __cfg = { send_page_view: true };
+            if (__mcfInternal) __cfg.traffic_type = 'internal';
+            gtag('config', '${GA4_ID}', __cfg);
           `,
         }}
       />
