@@ -47,6 +47,8 @@ export const metadata: Metadata = {
   },
   other: {
     'p:domain_verify': '73bf3c39201c0d9252eb77e95e611435',
+    // FlexOffers publisher site verification (2026-12-17). Keep: removing it can un-verify the site.
+    'fo-verify': '4f89c544-18d4-4e13-80a6-a477b65a8cd6',
   },
 }
 
