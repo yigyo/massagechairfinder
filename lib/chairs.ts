@@ -2699,6 +2699,7 @@ export const CHAIRS: Chair[] = [
     priceMin: 5499,
     affiliateTier: null,
     goodwinStatus: 'none',
+    inStock: false,  // 2026-12-20 weekly audit: SOLD OUT at massagechairheaven.com (collection page, both/all colors). No replacement found -- checked wishrockrelaxation.com (not carried there; only Sensation 4D is). First OOS flag for this chair; watch next cycle for the two-run deactivation rule.
     affiliateRetailer: 'massagechairheaven.com',
     affiliateUrl: 'https://www.massagechairheaven.com/products/rockertech-bliss%E2%84%A2-massage-chair',
     imageUrl: '/images/chairs/rockertech-bliss.webp',
@@ -2717,14 +2718,14 @@ export const CHAIRS: Chair[] = [
     priceMin: 6999,
     affiliateTier: null,
     goodwinStatus: 'none',
-    affiliateRetailer: 'massagechairheaven.com',
-    affiliateUrl: 'https://www.massagechairheaven.com/products/rockertech-sensation-4d-massage-chair',
+    affiliateRetailer: 'wishrockrelaxation.com',
+    affiliateUrl: 'https://wishrockrelaxation.com/products/rockertech-sensation-4d-massage-chair?aff=47',  // 2026-12-20: massagechairheaven.com confirmed SOLD OUT (both Gray/Black and Bronze/Tan via collection page). Re-wired to wishrockrelaxation.com, same $6,999 price, via our existing aff=47 program. Stock on new page shows Add to Cart (not Sold Out) but per-variant availability could not be confirmed from static fetch -- RE-VERIFY next cycle.
     imageUrl: '/images/chairs/rockertech-sensation-4d.jpg',
     imageWhiteBg: false,
     track: 'SL', roller: '4D',
     spaceSaving: true,
     zeroGravity: true, heat: true, foot: true, aiScanning: true,
-    aiNotes: 'SL-track 4D in the upper-mid tier ($5,000-$7,999). 2-level zero gravity. Lumbar heat. Dual reflexology foot rollers plus kneading calf rollers. TrueFit body scanning. Zero Wall Fit space-saving. 3-year warranty. Sold via Massage Chair Heaven.',
+    aiNotes: 'SL-track 4D in the upper-mid tier ($5,000-$7,999). 2-level zero gravity. Lumbar heat. Dual reflexology foot rollers plus kneading calf rollers. TrueFit body scanning. Zero Wall Fit space-saving. 3-year warranty. Re-wired 2026-12-20 to Wish Rock Relaxation after Massage Chair Heaven sold out in all colors.',
     goodwinLookupKey: 'rockertech sensation 4d',
     },
 
@@ -3478,10 +3479,10 @@ export const CHAIRS: Chair[] = [
     id: 'titan-ti-reflex-3d',
     name: 'Titan TI Reflex 3D',
     brand: 'Titan',
-    active: true,
+    active: false,
     goodwinActive: false,
-    mcfActive: true,
-    inStock: false,  // 2026-12-06 weekly audit: confirmed OUT OF STOCK at osakiusa.com (sole retailer; 'Sold out', clearance price 1999 from 5999 original -- classic pre-sellout pattern). No in-stock replacement found at massagechairwarehouse.com, massagechairstore.com, osakimassagechair.com, massagechairheaven.com, titanchair.com, massagechairs.com (non-exhaustive homepage check). CRITICAL watch: may go fully discontinued next cycle.
+    mcfActive: false,
+    inStock: false,  // 2026-12-20: deactivated per the two-run rule. Confirmed OUT OF STOCK at osakiusa.com (sole retailer) on both 2026-12-06 and 2026-12-20 audits; no in-stock replacement found either run (checked massagechairwarehouse.com, massagechairstore.com, osakimassagechair.com, massagechairheaven.com, titanchair.com, massagechairs.com). Possible successor: Titan 3D Quantum at titanchair.com, $1,799, in stock as of 2026-12-20 -- NOT yet added to catalog, needs its own spec verification before being treated as a replacement.
     priceMin: 1999,
     affiliateTier: 'A',
     affiliateRetailer: 'osakiusa.com',
@@ -3552,7 +3553,7 @@ export const CHAIRS: Chair[] = [
     goodwinActive: false,
     mcfActive: true,
     inStock: true,
-    priceMin: 3499,  // 2026-12-06 weekly audit: osakiusa.com confirmed live price $3,499 (sale from 2026-11-15 expired, reverted to prior level +6.1%), same mid band
+    priceMin: 3299,  // 2026-12-20 weekly audit: osakiusa.com now $3,299 (down 5.7% from $3,499), same mid band ($3,000-4,999), no propagation needed
     affiliateTier: 'A',
     affiliateRetailer: 'osakiusa.com',
     goodwinStatus: 'none',
