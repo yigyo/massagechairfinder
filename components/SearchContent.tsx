@@ -83,7 +83,8 @@ export default function SearchContent({ initialQuery }: { initialQuery: string }
     return acc
   }, {} as Record<RecordType, number>)
 
-  const ORDER: RecordType[] = ['best', 'brand', 'chair', 'article', 'compare']
+  // Groups follow the ranking: the type of the best result comes first.
+  const ORDER: RecordType[] = Array.from(new Set([...hits.map(h => h.type), 'best', 'chair', 'article', 'brand', 'compare'])) as RecordType[]
   const tabs: Tab[] = [
     { id: 'all', label: 'All', count: hits.length },
     ...ORDER

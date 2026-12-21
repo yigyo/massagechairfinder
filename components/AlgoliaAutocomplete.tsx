@@ -106,7 +106,8 @@ export default function AlgoliaAutocomplete({ variant = 'desktop', onNavigate }:
   }
 
   // ── Group hits by type for display ─────────────────────────────────────────
-  const ORDER: MCFHit['type'][] = ['best', 'brand', 'chair', 'article', 'compare']
+  // Groups follow the ranking: the type of the best result comes first.
+  const ORDER: MCFHit['type'][] = Array.from(new Set([...hits.map(h => h.type), 'best', 'chair', 'article', 'brand', 'compare'])) as MCFHit['type'][]
   const grouped = ORDER.map(type => ({
     type,
     label: TYPE_CONFIG[type].label,
