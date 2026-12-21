@@ -2,7 +2,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { getSearchClient, INDEX_NAME, TYPE_CONFIG, renderHighlight } from '@/lib/algolia'
+import { TYPE_CONFIG, renderHighlight } from '@/lib/algolia'
 import type { MCFHit } from '@/lib/algolia'
 
 interface Props {
@@ -24,30 +24,24 @@ export default function AlgoliaAutocomplete({ variant = 'desktop', onNavigate }:
   const router    = useRouter()
 
   // ── Search ─────────────────────────────────────────────────────────────────
+  const reqId = useRef(0)
   const search = useCallback(async (q: string) => {
-    const client = getSearchClient()
-    if (!client || !q.trim()) { setHits([]); setOpen(false); return }
+    if (!q.trim()) { setHits([]); setOpen(false); return }
+    const id = ++reqId.current
     setLoading(true)
     try {
-      const response = await client.searchSingleIndex({
-        indexName: INDEX_NAME,
-        searchParams: {
-          query: q,
-          hitsPerPage: 8,
-          attributesToHighlight: ['title', 'subtitle', 'brand'],
-          attributesToSnippet: ['subtitle:18'],
-          highlightPreTag: '<em>',
-          highlightPostTag: '</em>',
-        },
-      })
-      const raw = (response.hits || []) as MCFHit[]
+      // Site search (lib/site-search.ts), served from our own data since 2026-12-20.
+      const res = await fetch('/api/site-search?limit=8&q=' + encodeURIComponent(q))
+      const data = res.ok ? await res.json() : { hits: [] }
+      if (id !== reqId.current) return  // a newer keystroke already ran
+      const raw = (data.hits || []) as MCFHit[]
       setHits(raw)
       setOpen(raw.length > 0 || q.trim().length >= 2)
       setActiveIdx(-1)
     } catch {
-      setHits([])
+      if (id === reqId.current) setHits([])
     } finally {
-      setLoading(false)
+      if (id === reqId.current) setLoading(false)
     }
   }, [])
 
@@ -112,7 +106,7 @@ export default function AlgoliaAutocomplete({ variant = 'desktop', onNavigate }:
   }
 
   // ── Group hits by type for display ─────────────────────────────────────────
-  const ORDER: MCFHit['type'][] = ['best', 'chair', 'article', 'brand', 'compare']
+  const ORDER: MCFHit['type'][] = ['best', 'brand', 'chair', 'article', 'compare']
   const grouped = ORDER.map(type => ({
     type,
     label: TYPE_CONFIG[type].label,

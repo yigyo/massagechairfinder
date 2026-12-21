@@ -2,7 +2,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import Link from 'next/link'
-import { getSearchClient, INDEX_NAME, TYPE_CONFIG, renderHighlight } from '@/lib/algolia'
+import { TYPE_CONFIG, renderHighlight } from '@/lib/algolia'
 import type { MCFHit, RecordType } from '@/lib/algolia'
 
 const DEBOUNCE_MS = 200
@@ -23,33 +23,28 @@ export default function SearchContent({ initialQuery }: { initialQuery: string }
   const urlTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
 
   // ── Search ─────────────────────────────────────────────────────────────────
+  const reqId = useRef(0)
   const runSearch = useCallback(async (q: string) => {
-    const client = getSearchClient()
-    if (!client || !q.trim()) {
+    if (!q.trim()) {
       setHits([])
       setSearched(!!q)
       return
     }
+    const id = ++reqId.current
     setLoading(true)
     try {
-      const response = await client.searchSingleIndex({
-        indexName: INDEX_NAME,
-        searchParams: {
-          query: q,
-          hitsPerPage: 40,
-          attributesToHighlight: ['title', 'subtitle', 'brand'],
-          attributesToSnippet: ['subtitle:30'],
-          highlightPreTag: '<em>',
-          highlightPostTag: '</em>',
-        },
-      })
-      setHits((response.hits || []) as MCFHit[])
+      // Site search (lib/site-search.ts), served from our own data since 2026-12-20.
+      const res = await fetch('/api/site-search?limit=40&q=' + encodeURIComponent(q))
+      const data = res.ok ? await res.json() : { hits: [] }
+      if (id !== reqId.current) return  // a newer keystroke already ran
+      setHits((data.hits || []) as MCFHit[])
       setSearched(true)
     } catch {
+      if (id !== reqId.current) return
       setHits([])
       setSearched(true)
     } finally {
-      setLoading(false)
+      if (id === reqId.current) setLoading(false)
     }
   }, [])
 
@@ -88,7 +83,7 @@ export default function SearchContent({ initialQuery }: { initialQuery: string }
     return acc
   }, {} as Record<RecordType, number>)
 
-  const ORDER: RecordType[] = ['best', 'chair', 'article', 'brand', 'compare']
+  const ORDER: RecordType[] = ['best', 'brand', 'chair', 'article', 'compare']
   const tabs: Tab[] = [
     { id: 'all', label: 'All', count: hits.length },
     ...ORDER

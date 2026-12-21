@@ -1,0 +1,91 @@
+// lib/compare-index.ts
+// The canonical compare pages listed on /compare. Shared by the /compare index page
+// and site search, so a catalog change is made once. Stub pages are not listed here.
+
+export interface ComparisonEntry {
+  slug: string
+  chairA: string
+  chairB: string
+  tier: string
+  summary: string
+}
+
+export const COMPARISONS: ComparisonEntry[] = [
+  {
+    slug: 'osaki-os-pro-maestro-le-vs-ogawa-og8901',
+    chairA: 'Osaki OS-Pro Maestro LE',
+    chairB: 'Ogawa Master Drive DUO LE (OG-8901)',
+    tier: '$8,000-$11,999',
+    summary: 'Two premium SL-track 4D chairs around $9,000. The Maestro LE adds AI body scanning; the OG-8901 adds a 320 lb rating, a dual roller system, and near-zero wall clearance.',
+  },
+  {
+    slug: 'titan-3d-prestige-vs-ogawa-og6400',
+    chairA: 'Titan 3D Prestige',
+    chairB: 'Ogawa Active XL Duo (OG-6400)',
+    tier: 'Mid to upper-mid tier',
+    summary: 'Two mid-tier SL-track 3D chairs priced within $200. The Titan reclines within an inch of the wall; the OG-6400 carries a 320 lb rating and a dual roller system.',
+  },
+  {
+    slug: 'infinity-dynasty-4d-vs-infinity-genesis-max-4d',
+    chairA: 'Infinity Genesis Max 4D',
+    chairB: 'Infinity Dynasty 4D',
+    tier: '$8,000-$11,999',
+    summary: 'Same brand, same L-track 4D specs, same premium tier now. The Genesis Max is the lower-priced pick and adds confirmed stretch programs. The Dynasty costs more but has confirmed petite and plus-size fit data.',
+  },
+  {
+    slug: 'luraco-i9-max-plus-vs-panasonic-mak1',
+    chairA: 'Luraco i9 Max Plus',
+    chairB: 'Panasonic MAK1',
+    tier: '$12,000 and up',
+    summary: 'The i9 Max Plus is Made in USA, has L-track and zero gravity, and is the lower-priced of the two. The MAK1 has no zero gravity and an S-track. A clear case for most buyers.',
+  },
+  {
+    slug: 'amamedics-hilux-4d-vs-titan-pro-vigor-4d',
+    chairA: 'AmaMedics Hilux 4D',
+    chairB: 'Titan Pro-Vigor 4D',
+    tier: 'Mid to upper-mid tier',
+    summary: 'Both SL-track 4D with heated rollers. The Hilux is a tier lower in price and fits buyers from 4\'11". The Vigor has a 3.9-inch wall clearance for tight rooms.',
+  },
+  {
+    slug: 'kyota-yugana-m780-vs-osaki-os-pro-maestro-le',
+    chairA: 'Kyota Yugana M780 4D',
+    chairB: 'Osaki OS-Pro Maestro LE',
+    tier: 'Upper-mid to premium tier',
+    summary: 'An upper-mid-tier L-track vs a premium-tier SL-track. The Yugana fits petite buyers to 4\'8" and needs 2 inches of wall clearance. The Maestro adds full SL coverage.',
+  },
+  {
+    slug: 'relaxonchair-yukon-4d-vs-rockertech-sensation-4d',
+    chairA: 'Relax On Chair YUKON-4D',
+    chairB: 'RockerTech Sensation 4D',
+    tier: '$5,000-$7,999',
+    summary: 'Both SL-track 4D, closely priced. The Sensation adds TrueFit body scanning and dual reflexology foot rollers. The YUKON prioritizes precision pressure control.',
+  },
+  {
+    slug: 'ogawa-og6400-vs-titan-pro-vigor-4d',
+    chairA: 'Ogawa Active XL Duo 3D',
+    chairB: 'Titan Pro-Vigor 4D',
+    tier: '$5,000-$7,999',
+    summary: 'Both now land in the upper-mid tier within $800 of each other. The Ogawa adds 320 lb plus-size fit and 11-inch wall clearance. The Pro-Vigor 4D adds heated rollers and 4D precision for buyers under 260 lbs.',
+  },
+  {
+    slug: 'kahuna-sm-7300s-vs-relaxonchair-yukon-4d',
+    chairA: 'Kahuna SM-7300S',
+    chairB: 'Relax On Chair YUKON-4D',
+    tier: '$5,000-$7,999',
+    summary: 'Closely priced. The SM-7300S adds 3-stage zero gravity and heat to lumbar, calves, and feet. The YUKON-4D delivers 4D roller precision at the lower price.',
+  },
+  {
+    slug: 'daiwa-relax-2-zero-3d-vs-synca-jp3000',
+    chairA: 'Daiwa Relax 2 Zero 3D',
+    chairB: 'Synca JP-3000',
+    tier: '$8,000-$11,999',
+    summary: 'Both S-track for upper and mid-back. The Daiwa is the lower-priced of the two, with confirmed 4\'8" to 6\'6" fit. The JP-3000 has a 5D roller and Japanese manufacturing.',
+  },
+  {
+    slug: 'jpmedics-kumo-4d-vs-jpmedics-kaze-duo',
+    chairA: 'JPMedics Kumo 4D',
+    chairB: 'JPMedics KaZe Duo',
+    tier: 'Premium to ultra-premium tier',
+    summary: 'The Kumo 4D costs less and confirms stretch programs and body scanning. The KaZe Duo is a space-saving design that reclines 1 inch from the wall and adds a dual 4D roller mechanism.',
+  },
+]
