@@ -44,7 +44,7 @@ export const TYPE_CONFIG: Record<RecordType, { label: string; badge: string }> =
   chair:   { label: 'Chair',      badge: 'bg-navy text-white' },
   article: { label: 'Guide',      badge: 'bg-teal text-white' },
   brand:   { label: 'Brand',      badge: 'bg-gold text-white' },
-  compare: { label: 'Compare',    badge: 'bg-charcoal text-white' },
+  compare: { label: 'Compare',    badge: 'bg-navy text-white' },  // bg-charcoal was purged (lib/ is not in Tailwind content), badge rendered invisible
 }
 
 // Render Algolia highlight markup safely: strip everything except <em>
