@@ -715,7 +715,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
     excerpt: 'Most massage chairs are built for a specific range of bodies. Here is how to find out whether a chair will actually fit you, before you spend several thousand dollars and find out it will not.',
     order: 4,
     publishedAt: '2026-04-27',
-    updatedAt: '2026-11-13',
+    updatedAt: '2026-12-21',
     body: `<p>Most massage chair descriptions list a height range somewhere in the specs. Most buyers glance at it, confirm they are vaguely within the numbers, and move on. This is a mistake.</p>
 
 <p>The height spec is not a suggestion. It describes the physical range the chair's roller track was engineered to travel. A buyer who is two inches outside that range does not get a slightly off massage. They get a roller that misses their neck, or one that presses into their lower back at the wrong angle. A chair that fits is transformative. A chair that does not fit gets used twice and then becomes an expensive end table.</p>
@@ -857,7 +857,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <h4>What the catalog shows</h4>
 
-<p>Several chairs in our catalog list a spring-loaded extendable footrest: the <a href="/chairs/titan-ti-h7">Titan Ti-H7</a> and <a href="/chairs/titan-telos">Titan Telos</a> (both Under $3,000) and the <a href="/chairs/titan-4d-ion">Titan 4D ION (RT5653)</a> ($3,000-$4,999). Powered extension is available lower than many buyers expect: the <a href="/chairs/titan-ti-reflex-3d">Titan TI Reflex 3D</a> (Under $3,000) lists an automatic extendable footrest, the <a href="/chairs/titan-pro-4d-endor">Titan Pro 4D Endor</a> ($3,000-$4,999) lists automatic foot extension, and the <a href="/chairs/osaki-os-highpointe-4d">Osaki OS-Highpointe 4D</a> ($3,000-$4,999) lists an 8-inch automatic legrest extension.</p>
+<p>Several chairs in our catalog list a spring-loaded extendable footrest: the <a href="/chairs/titan-ti-h7">Titan Ti-H7</a> and <a href="/chairs/titan-telos">Titan Telos</a> (both Under $3,000) and the <a href="/chairs/titan-4d-ion">Titan 4D ION (RT5653)</a> ($3,000-$4,999). Powered extension is available lower than many buyers expect: the <a href="/chairs/titan-pro-4d-endor">Titan Pro 4D Endor</a> (Under $3,000) lists automatic foot extension, and the <a href="/chairs/osaki-os-highpointe-4d">Osaki OS-Highpointe 4D</a> ($3,000-$4,999) lists an 8-inch automatic legrest extension.</p>
 
 <h4>How to tell which one a chair has</h4>
 
