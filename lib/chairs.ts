@@ -3584,9 +3584,9 @@ export const CHAIRS: Chair[] = [
     inStock: true,
     priceMin: 8999,
     affiliateTier: 'A',
-    affiliateRetailer: 'osakiusa.com',
-    goodwinStatus: 'none',
-    affiliateUrl: 'https://osakiusa.com/products/osaki-os-pro-maestro-4d',
+    affiliateRetailer: 'wishrockrelaxation.com',
+    goodwinStatus: 'affiliate',
+    affiliateUrl: 'https://wishrockrelaxation.com/products/osaki-os-pro-maestro-massage-chair?aff=47',
     imageUrl: 'https://osakiusa.com/cdn/shop/products/Maestrolifeimagecostco_700x700.jpg?v=1742573946',
     imageWhiteBg: false,
     track: 'SL',
@@ -3599,7 +3599,7 @@ export const CHAIRS: Chair[] = [
     reviewRating: 4.67,
     reviewCount: 6,
     reviewSource: 'osakiusa.com',
-    aiNotes: 'Verified 2026-09-17 against the brand product page https://osakiusa.com/products/osaki-os-pro-maestro-4d. Listed at 8999 with no discount. Listing bullets state, verbatim and in full: 4D Massage Mechanism, Heated Back Roller, Computerized Body Scanning, SL-Track, 8 Auto Programs and 6 Massage Styles, Space Saving Technology, Zero Gravity Reclining, Deep Calf Kneading, Convenient Shortcut Panel, Surround Sound Bluetooth Speakers. Zero gravity stage count is NOT stated and is omitted. Heat is recorded from Heated Back Roller, which is back-roller heat rather than the lumbar pad heat most chairs in this catalog use. Foot massage is NOT claimed in the bullets and is omitted. Weight capacity, user height range, track length in inches and wall clearance are NOT stated and are omitted. Warranty on the listing is 5 Year, 3 Years Full Service plus an additional 2 Years Parts, which is the longest coverage of any Osaki entry here. Review rating 4.67 from 6 reviews (4 five-star, 2 four-star) and the brand collection listing agrees at 4.67 from 6. This is a DIFFERENT chair from the Osaki OS-Pro Maestro LE already in the catalog; keep the two distinct. Strong search demand: osaki os-4d pro maestro massage chair carries 720 monthly US searches and osaki os-pro maestro massage chair 140, with ranking pages averaging only 1.2 to 5.9 backlinks.',
+    aiNotes: 'Buy link re-wired 2026-12-23 to the paying Wish Rock listing https://wishrockrelaxation.com/products/osaki-os-pro-maestro-massage-chair (titled Osaki OS-4D Pro Maestro, 8999, in stock in five colors, describes 4D heated rollers and an L-track to the glutes, consistent with this row). Verified 2026-09-17 against the brand product page https://osakiusa.com/products/osaki-os-pro-maestro-4d. Listed at 8999 with no discount. Listing bullets state, verbatim and in full: 4D Massage Mechanism, Heated Back Roller, Computerized Body Scanning, SL-Track, 8 Auto Programs and 6 Massage Styles, Space Saving Technology, Zero Gravity Reclining, Deep Calf Kneading, Convenient Shortcut Panel, Surround Sound Bluetooth Speakers. Zero gravity stage count is NOT stated and is omitted. Heat is recorded from Heated Back Roller, which is back-roller heat rather than the lumbar pad heat most chairs in this catalog use. Foot massage is NOT claimed in the bullets and is omitted. Weight capacity, user height range, track length in inches and wall clearance are NOT stated and are omitted. Warranty on the listing is 5 Year, 3 Years Full Service plus an additional 2 Years Parts, which is the longest coverage of any Osaki entry here. Review rating 4.67 from 6 reviews (4 five-star, 2 four-star) and the brand collection listing agrees at 4.67 from 6. This is a DIFFERENT chair from the Osaki OS-Pro Maestro LE already in the catalog; keep the two distinct. Strong search demand: osaki os-4d pro maestro massage chair carries 720 monthly US searches and osaki os-pro maestro massage chair 140, with ranking pages averaging only 1.2 to 5.9 backlinks.',
   },
 
   // 2026-11-07 catalog discovery: osakiusa.com Titan backfill batch 3
