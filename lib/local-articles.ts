@@ -1122,7 +1122,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <p><strong>OHCO</strong> occupies the ultra-premium tier with the M.8 NEO LE ($12,000 and up), one of the highest-priced chairs in the US market. It is positioned alongside Panasonic and JPMedics for buyers with no ceiling on budget.</p>
 
-<p><strong>Positive Posture</strong> offers the Brio Sport ($8,000-$11,999) and Brio Plus ($5,000-$7,999), both targeting the premium tier with a focus on posture and spinal alignment. The brand has a strong physical therapy partnership background.</p>
+<p><strong>Positive Posture</strong> offers the L-track 4D Brio Plus ($3,000-$4,999) and Brio Sport ($8,000-$11,999) and the dual-mechanism DualTech, CoreWave and DualTech Pro AI, all with a focus on posture and spinal alignment. The brand has a strong physical therapy partnership background.</p>
 
 <p><strong>Svago</strong> straddles the line between zero gravity recliners and light massage chairs. The ZGR (Under $3,000) and Newton ($3,000-$4,999) are not heavy-duty massage chairs in the same sense as an SL-track system: they are zero gravity recliners with massage functions. Relevant for buyers who want the zero gravity positioning benefit at a lower price than a full massage chair delivers.</p>
 

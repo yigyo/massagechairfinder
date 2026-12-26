@@ -51,7 +51,7 @@ const EDITORIAL: Record<string, Editorial> = {
   },
   'positive-posture-brio-sport': {
     label: 'Wide confirmed height fit, L-track 4D',
-    why: "The Positive Posture Brio Sport is confirmed for buyers from 5'0\" to 6'5\" with a 47-inch L-track, 4D rollers, heat, and foot massage in the $8,000-$11,999 band. The 47-inch track length combined with the confirmed height range means the roller path is designed to reach the true lumbar on taller bodies. 265-lb weight capacity. No zero gravity on this model. For tall buyers who want confirmed height fit with 4D roller depth at the premium tier, this is the documented-fit option.",
+    why: "The Positive Posture Brio Sport is confirmed for buyers from 5'0\" to 6'5\" with a 49-inch L-track, 4D rollers, heat, and foot massage in the $8,000-$11,999 band. The 49-inch track length combined with the confirmed height range means the roller path is designed to reach the true lumbar on taller bodies. 265-lb weight capacity. Zero gravity recline is included. For tall buyers who want confirmed height fit with 4D roller depth at the premium tier, this is the documented-fit option.",
   },
   'daiwa-black-panther-supreme-hybrid': {
     label: 'Wide confirmed height range: 4\'8" to 6\'6"',

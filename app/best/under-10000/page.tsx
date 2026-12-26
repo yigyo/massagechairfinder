@@ -15,7 +15,7 @@ const PICK_IDS = [
   "kahuna-dios-7300",
   "ogawa-og8901",
   "osaki-os-pro-maestro-le",
-  "positive-posture-brio-plus",
+  "positive-posture-brio-sport",
   "infinity-genesis-max",
 ]
 
@@ -41,9 +41,9 @@ const EDITORIAL: Record<string, Editorial> = {
     label: "Best full-body SL-track at this tier",
     why: "The Osaki OS-Pro Maestro LE is the best all-around SL-track chair in the $8,000-$11,999 band. The 4D roller system covers the full spine from cervical through lumbar and into the glutes, while the upper-body airbag system provides serious shoulder, arm, and hip coverage. The body scanning system runs per session and adjusts roller start position, which is particularly useful for buyers whose posture varies or who share the chair with people of different heights. For buyers whose pain extends into the upper back, neck, and shoulders as well as the lower back, the Maestro's full-spine coverage is the strongest single-chair solution in this tier.",
   },
-  "positive-posture-brio-plus": {
+  "positive-posture-brio-sport": {
     label: "Best focused L-track at this tier",
-    why: "The Positive Posture Brio Plus is for the buyer who knows their pain is in the lower back, hips, and glutes and wants an L-track chair from a brand with a strong support reputation. In the $5,000-$7,999 band with an L-track 4D roller, heat, and foot rollers, it delivers the core L-track experience without the extras that inflate the price of other chairs in this tier. Positive Posture has a smaller catalog than brands like Infinity or Osaki, which means their support resources are more concentrated. For buyers who value brand focus and clean feature implementation over the broadest feature list, the Brio Plus is worth consideration.",
+    why: "The Positive Posture Brio Sport is for the buyer who knows their pain is in the lower back, hips, and glutes and wants an L-track chair built around it. In the $8,000-$11,999 band, its 49-inch L-track carries a 4D roller from the neck under the seat to the glutes, with zero gravity, heat, foot rollers, body scan and a stretch program. It is confirmed for 5'0\" to 6'5\" with a 265 lb capacity, so check the weight limit first. Positive Posture has a smaller catalog than brands like Infinity or Osaki, which means fewer showrooms to try one. For buyers who value a focused L-track chair over the broadest feature list, the Brio Sport is worth consideration.",
   },
   "infinity-genesis-max": {
     label: "Best L-track value at this tier",
@@ -60,7 +60,7 @@ interface Faq {
 const FAQS: Faq[] = [
   {
     q: "What is the best massage chair under $10,000?",
-    a: "It depends on the pain pattern. For lower back pain that radiates into the hips and glutes, choose an L-track pick: the Kyota Yugana M780, Positive Posture Brio Plus, or Infinity Genesis Max. For pain that spans the full back including neck and shoulders, the SL-track Kahuna Dios-7300 or Osaki OS-Pro Maestro LE cover more ground. For buyers above 265 lbs, the Ogawa Master Drive DUO LE confirms 320 lbs.",
+    a: "It depends on the pain pattern. For lower back pain that radiates into the hips and glutes, choose an L-track pick: the Kyota Yugana M780, Positive Posture Brio Sport, or Infinity Genesis Max. For pain that spans the full back including neck and shoulders, the SL-track Kahuna Dios-7300 or Osaki OS-Pro Maestro LE cover more ground. For buyers above 265 lbs, the Ogawa Master Drive DUO LE confirms 320 lbs.",
   },
   {
     q: "Is it worth spending close to $10,000 instead of $7,000?",
@@ -276,7 +276,7 @@ export default function BestUnder10kPage() {
       <div className="bg-white border border-sand rounded-xl p-6 mb-10 max-w-2xl">
         <h2 className="text-xl font-serif font-semibold text-navy mb-3">How to narrow from here</h2>
         <p className="text-charcoal leading-relaxed mb-3">
-          Track type is the primary split. For lower back pain that radiates into the hips and glutes, choose an L-track: the Kyota Yugana M780 ($5,000-$7,999), Positive Posture Brio Plus ($5,000-$7,999), or Infinity Genesis Max ($8,000-$11,999). For pain that spans the full back including neck and shoulders, choose SL-track: the Kahuna Dios-7300 ($5,000-$7,999) or Osaki Maestro LE ($8,000-$11,999).
+          Track type is the primary split. For lower back pain that radiates into the hips and glutes, choose an L-track: the Kyota Yugana M780 ($5,000-$7,999), Positive Posture Brio Sport ($8,000-$11,999), or Infinity Genesis Max ($8,000-$11,999). For pain that spans the full back including neck and shoulders, choose SL-track: the Kahuna Dios-7300 ($5,000-$7,999) or Osaki Maestro LE ($8,000-$11,999).
         </p>
         <p className="text-charcoal leading-relaxed mb-3">
           For buyers above 265 lbs, the Ogawa Master Drive DUO LE is the confirmed 320-lb plus-size option in this tier. For buyers in tight rooms, the Kyota Yugana and Infinity Genesis Max both require only 2 inches of wall clearance.

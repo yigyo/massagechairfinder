@@ -434,16 +434,6 @@ export const BEST_MEMBERSHIP: Record<string, BestMembership[]> = {
       slug: "neck-shoulders"
     }
   ],
-  "positive-posture-brio-plus": [
-    {
-      label: "Best Premium Massage Chairs Over $5,000",
-      slug: "premium"
-    },
-    {
-      label: "Best Massage Chairs Under $10,000 (2026): 6 Picks",
-      slug: "under-10000"
-    }
-  ],
   "positive-posture-brio-sport": [
     {
       label: "6 Best Massage Chairs for Sports Recovery",
@@ -452,6 +442,16 @@ export const BEST_MEMBERSHIP: Record<string, BestMembership[]> = {
     {
       label: "Best Massage Chairs for Tall People, Including Big and Tall",
       slug: "tall-people"
+    },
+    {
+      label: "Best Massage Chairs Under $10,000 (2026): 6 Picks",
+      slug: "under-10000"
+    }
+  ],
+  "positive-posture-dualtech": [
+    {
+      label: "Best Premium Massage Chairs Over $5,000",
+      slug: "premium"
     }
   ],
   "relaxe-shiatsu": [

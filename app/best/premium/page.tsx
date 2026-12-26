@@ -16,7 +16,7 @@ const PICK_IDS = [
   'jpmedics-kumo-4d',
   'daiwa-legacy-4',
   'osaki-os-pro-maestro-le',
-  'positive-posture-brio-plus',
+  'positive-posture-dualtech',
   'daiwa-black-panther-supreme-hybrid',
   'daiwa-pegasus-hybrid',
 ]
@@ -47,9 +47,9 @@ const EDITORIAL: Record<string, Editorial> = {
     label: 'Best premium SL-track with body scanning',
     why: "The Maestro LE delivers SL-track, 4D rollers, and body scanning in the $8,000-$11,999 band. Space-saving 5-inch wall clearance. Body scanning positions the roller precisely at the cervical vertebrae before each session, which matters more at 4D speeds where roller placement errors are amplified. For buyers who want 4D coverage accuracy across the full spine, this is the pick. 260 lb capacity, confirmed 5'2\" to 6'1\".",
   },
-  'positive-posture-brio-plus': {
-    label: 'L-track 4D with ergonomic focus',
-    why: "The Positive Posture Brio Plus is an L-track chair with 4D rollers, heat, and foot massage in the $5,000-$7,999 band. Positive Posture designs its chairs around spinal alignment and ergonomic seating geometry rather than feature quantity, which shapes how the roller path and recline position interact. No zero gravity on this model. For buyers in the premium range who prioritize L-track glute coverage and 4D roller depth from a brand with a distinct ergonomic design approach, this is the pick.",
+  'positive-posture-dualtech': {
+    label: 'Two mechanisms at once, 3 inches from the wall',
+    why: "The Positive Posture DualTech runs two massage mechanisms together on a 46-inch SL-track: a 4D roller on the neck, upper back and lumbar while a second mechanism works the glutes, so the whole back is treated at once rather than in turn. It sits in the $5,000-$7,999 band with zero gravity, body scan, lower back and calf heat, foot rollers and a stretch program, and it reclines within 3 inches of a wall. Confirmed for 5'0\" to 6'4\" and 265 lbs. For a premium buyer who wants full-back coverage without waiting for one roller to travel the track, this is the pick.",
   },
   'daiwa-black-panther-supreme-hybrid': {
     label: 'Widest confirmed fit range in catalog, HybriFlex SL-track',
