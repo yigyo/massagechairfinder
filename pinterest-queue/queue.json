@@ -166,5 +166,16 @@
     "pin_id": "1090645234841224155",
     "pin_url": "https://www.pinterest.com/pin/1090645234841224155/",
     "posted_at": "2026-12-21T11:15:19Z"
+  },
+  {
+    "id": "S-PARTSQ-2026-12-28",
+    "status": "pending",
+    "board": "buyer-mistakes",
+    "image": "pinterest-queue/assets/S-PARTSQ-2026-12-28.png",
+    "title": "Before you buy a massage chair: ask who sells the parts",
+    "description": "A massage chair warranty is only as good as the parts behind it. Before you pay, ask three things: does the brand sell replacement parts directly to owners, does it keep stocking parts after a model is discontinued, and who pays freight on a service call. Then check the labor years, since many standard warranties cover labor in year one only. The full question list is in the warranty guide.",
+    "link": "https://www.massagechairfinder.com/learn/massage-chair-warranty-guide",
+    "campaign": "parts-question",
+    "alt_text": "Woman in a brown massage chair by a window under the headline: before you buy a massage chair, who sells the parts?"
   }
 ]
