@@ -18,6 +18,12 @@ const nextConfig = {
       // Affiliate retailer domains -- add new entries here as affiliate relationships expand
       { protocol: 'https', hostname: 'wishrockrelaxation.com' },
       { protocol: 'https', hostname: '**.wishrockrelaxation.com' },
+      { protocol: 'https', hostname: 'osakiusa.com' },
+      { protocol: 'https', hostname: 'gameroomempire.com' },
+      { protocol: 'https', hostname: 'massagechairwarehouse.com' },
+      { protocol: 'https', hostname: 'www.zarifausa.com' },
+      { protocol: 'https', hostname: 'zarifausa.com' },
+      { protocol: 'https', hostname: 'massagechairsbuy.com' },
       { protocol: 'https', hostname: 'relaxe.co' },
       { protocol: 'https', hostname: '**.relaxe.co' },
       { protocol: 'https', hostname: 'kahunachair.com' },
