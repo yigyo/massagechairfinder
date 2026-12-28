@@ -2420,7 +2420,7 @@ export const LOCAL_ARTICLES: LocalArticle[] = [
 
 <h2>The major Japanese brands</h2>
 
-<p>Panasonic entered the massage chair market as an extension of its medical equipment division. The MAF1 ($5,000-$7,999) and the MAK1 ($12,000 and up) reflect that heritage: methodical, precise, and built around consistent therapeutic delivery rather than feature count. The MAK1 in particular is considered one of the most technically refined chairs in the US market. Both are S-track, which is a real limitation for buyers with lower back pain that extends into the hips, but within the upper and mid-back range, the roller quality is exceptional.</p>
+<p>Panasonic entered the massage chair market as an extension of its medical equipment division. The MAF1 ($3,000-$4,999) and the MAK1 ($12,000 and up) reflect that heritage: methodical, precise, and built around consistent therapeutic delivery rather than feature count. The MAK1 in particular is considered one of the most technically refined chairs in the US market. Both are S-track, which is a real limitation for buyers with lower back pain that extends into the hips, but within the upper and mid-back range, the roller quality is exceptional.</p>
 
 <p>Fujiiryoki is the largest massage chair manufacturer in Japan by production volume and has been making chairs since 1954. Their chairs in the US market include the Calm Plus ($3,000-$4,999, Flex-track, 4D), the Cyber Relax Elite ($8,000-$11,999, Flex-track, 4D), and several AI-designation models in the premium and ultra-premium tiers. Fujiiryoki's Flex-track is a proprietary track design that attempts to combine S-track upper-back coverage with lower extension, addressing the coverage gap that limits pure S-track chairs.</p>
 

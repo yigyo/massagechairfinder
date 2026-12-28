@@ -23,8 +23,8 @@ interface Editorial {
 
 const EDITORIAL: Record<string, Editorial> = {
   'panasonic-maf1': {
-    label: 'Best S-track mid-range',
-    why: "The Panasonic MAF1 is a compact S-track chair with 4D rollers, confirmed for 4'8\" to 6'2\" and 264 lbs. Space-saving recline. In the $5,000-$7,999 band, it is the mid-range S-track specialist in the catalog. S-track focuses the full roller path on the neck, shoulders, and upper back without extending into the lower body, which is the right design when pain is concentrated above the lumbar. The rollers are infrared-heated, meaning heat follows the massage path rather than staying fixed at one zone. Note: no zero gravity on this model.",
+    label: 'Best S-track under $5,000',
+    why: "The Panasonic MAF1 is a compact S-track chair with 4D rollers, confirmed for 4'8\" to 6'2\" and 264 lbs. Space-saving recline. In the $3,000-$4,999 band, it is the S-track specialist in the catalog. S-track focuses the full roller path on the neck, shoulders, and upper back without extending into the lower body, which is the right design when pain is concentrated above the lumbar. The rollers are infrared-heated, meaning heat follows the massage path rather than staying fixed at one zone. Note: no zero gravity on this model.",
   },
   'osaki-os-pro-maestro-le': {
     label: 'Premium full-coverage',

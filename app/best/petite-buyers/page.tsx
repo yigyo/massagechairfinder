@@ -35,7 +35,7 @@ const EDITORIAL: Record<string, Editorial> = {
   },
   "panasonic-maf1": {
     label: "Best compact Japanese design",
-    why: "The Panasonic MAF1 is confirmed from 4 foot 8 inches to 6 foot 2 inches and measures just 27 inches wide, the most compact full-featured chair in the catalog. S-track covers the neck through the lumbar. No zero gravity and no L or SL extension, which means it is not the right pick for buyers with lower back pain that radiates into the hips. But for petite buyers managing upper and mid-back tension who also have limited room width, the MAF1 is purpose-built. Panasonic manufacturing heritage, 264-lb capacity. It sits in the $5,000-$7,999 band.",
+    why: "The Panasonic MAF1 is confirmed from 4 foot 8 inches to 6 foot 2 inches and measures just 27 inches wide, the most compact full-featured chair in the catalog. S-track covers the neck through the lumbar. No zero gravity and no L or SL extension, which means it is not the right pick for buyers with lower back pain that radiates into the hips. But for petite buyers managing upper and mid-back tension who also have limited room width, the MAF1 is purpose-built. Panasonic manufacturing heritage, 264-lb capacity. It sits in the $3,000-$4,999 band.",
   },
   "daiwa-majesty-2d": {
     label: "Best L-track confirmed to 4'8\"",

@@ -31,7 +31,7 @@ const EDITORIAL: Record<string, Editorial> = {
   },
   'panasonic-maf1': {
     label: 'Best for neck and upper-back focus',
-    why: "The Panasonic MAF1 is the S-track specialist in this range, now priced within this page's range after a 2026-11-15 price drop to $4,799. S-track focuses the entire roller path on the neck and upper back. 4D rollers, infrared-heated massage heads, confirmed 4'8\" to 6'2\" and 264 lbs, space-saving recline. Note: no zero gravity. For buyers whose pain is strictly in the cervical and thoracic spine, an S-track at this price delivers more focused technique than an SL-track covering the full spine at similar cost.",
+    why: "The Panasonic MAF1 is the S-track specialist in this range, now priced within this page's range after a November 2026 price drop. S-track focuses the entire roller path on the neck and upper back. 4D rollers, infrared-heated massage heads, confirmed 4'8\" to 6'2\" and 264 lbs, space-saving recline. Note: no zero gravity. For buyers whose pain is strictly in the cervical and thoracic spine, an S-track at this price delivers more focused technique than an SL-track covering the full spine at similar cost.",
   },
   'titan-pro-vigor-4d': {
     label: 'Best SL-track 4D near this budget',
@@ -131,7 +131,7 @@ export default function BestUnder5000Page() {
         <Link href="/learn/sl-track" className="text-bronze hover:text-gold transition-colors">SL-track</Link>{' '}
         chairs in the entry tier and the first{' '}
         <Link href="/learn/4d-vs-3d-massage-chair-rollers" className="text-bronze hover:text-gold transition-colors">4D roller</Link>{' '}
-        options just above. Two of the picks (Panasonic MAF1 and Titan Pro-Vigor 4D) are priced just above this page's ceiling, but they are included because no comparable options exist right at the ceiling in these use cases.
+        options just above. One of the picks, the Titan Pro-Vigor 4D, is priced just above this page's ceiling, but it is included because no comparable option exists right at the ceiling for that use case.
       </p>
       <p className="text-warm-gray text-sm mb-2 max-w-2xl">
         Updated June 2026. For a focused view by price tier, see the{' '}
