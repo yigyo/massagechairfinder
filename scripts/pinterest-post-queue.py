@@ -7,9 +7,12 @@ Credentials come from GitHub Actions repo secrets:
   PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN
 
 A fresh access token is minted from the refresh token on every run, so the
-30-day access-token expiry never bites. The refresh token itself lasts about a
-year (minted 2026-10-26); redo the OAuth flow in social-automation/PIN-SETUP.md
-before then and update the PINTEREST_REFRESH_TOKEN secret.
+30-day access-token expiry never bites. Pinterest ROTATES the refresh token on
+every refresh (each one lives 60 days), so every run, even one with nothing
+pending, refreshes and writes the new refresh token to the file named by
+PINTEREST_NEW_REFRESH_FILE. The workflow's next step stores it back into the
+PINTEREST_REFRESH_TOKEN secret with the GH_SECRETS_PAT token. Without that
+write-back the secret ages out (it did on 2026-12-28, error code 28).
 
 queue.json is a JSON array. mcf-operator appends entries like:
   {
@@ -67,6 +70,14 @@ def refresh_access_token():
         sys.exit("Pinterest token refresh failed: %s %s\n%s" % (e.code, e.reason, e.read().decode(errors="replace")))
     if not data.get("access_token"):
         sys.exit("Token refresh returned no access_token")
+    new_rt = data.get("refresh_token")
+    out = os.environ.get("PINTEREST_NEW_REFRESH_FILE")
+    if new_rt:
+        print("::add-mask::" + new_rt)
+        if out and new_rt != os.environ.get("PINTEREST_REFRESH_TOKEN"):
+            with open(out, "w") as f:
+                f.write(new_rt)
+            print("Pinterest returned a rotated refresh token; handed to the secret update step.")
     return data["access_token"]
 
 
@@ -125,6 +136,9 @@ def main():
     if not os.path.exists(QUEUE_PATH):
         print("No queue file; nothing to do.")
         return
+    # Refresh first, even with nothing pending: the scheduled runs keep the
+    # rotating refresh token alive between pins.
+    token = refresh_access_token()
     with open(QUEUE_PATH) as f:
         queue = json.load(f)
     pending = [e for e in queue if e.get("status") == "pending"]
@@ -132,7 +146,6 @@ def main():
         print("No pending entries in queue.json.")
         return
 
-    token = refresh_access_token()
     failures = 0
     for e in pending:
         try:
