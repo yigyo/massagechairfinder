@@ -39,7 +39,30 @@ jobs:
           PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
           PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
           PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+          PINTEREST_NEW_REFRESH_FILE: ${{ runner.temp }}/pinterest_new_refresh
         run: python scripts/pinterest-post-queue.py
+
+      # Pinterest rotates the refresh token on every refresh (60-day life).
+      # Store the new one back into the repo secret, or the secret ages out.
+      # GITHUB_TOKEN cannot write secrets; GH_SECRETS_PAT is a fine-grained
+      # token on this repo with "Secrets: Read and write".
+      - name: Save rotated Pinterest refresh token
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_PAT }}
+          NEW_FILE: ${{ runner.temp }}/pinterest_new_refresh
+        run: |
+          if [ ! -s "$NEW_FILE" ]; then
+            echo "No rotated refresh token this run."
+            exit 0
+          fi
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Pinterest rotated its refresh token but GH_SECRETS_PAT is not set, so PINTEREST_REFRESH_TOKEN was not updated and will expire."
+            exit 1
+          fi
+          gh secret set PINTEREST_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$NEW_FILE"
+          rm -f "$NEW_FILE"
+          echo "PINTEREST_REFRESH_TOKEN updated."
 
       - name: Commit updated queue status
         if: always()
