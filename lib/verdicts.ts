@@ -62,6 +62,9 @@ const CHAIR_VERDICTS: Record<string, Omit<Verdict, 'label' | 'brandGrade'>> = {
   'jpmedics-kumo-4d': { kind: 'buy', reason: "3 years of in-home service, parts and labor on JPMedics' own warranty, extendable to 5", sourceName: "JPMedics warranty", sourceUrl: JPMEDICS_PDF },
   'jpmedics-kaze-duo': { kind: 'buy', reason: "3 years of in-home service, parts and labor on JPMedics' own warranty, extendable to 5", sourceName: "JPMedics warranty", sourceUrl: JPMEDICS_PDF },
   'positive-posture-brio-plus': { kind: 'buy', reason: "3 years of in-home parts and labor on its own listing, the longest labor cover we found at this price", sourceName: "product listing", sourceUrl: 'https://www.wishrockrelaxation.com/products/positive-posture-brio-massage-chair-1' },
+  'synca-wellness-hisho': { kind: 'buy', reason: "3 years of in-home service, parts and frame on Synca's own product page, the longest labor cover we found at this price", sourceName: "Synca product page", sourceUrl: 'https://syncamassagechair.com/products/hisho' },
+  'synca-wellness-jp3000': { kind: 'buy', reason: "5 years of in-home service, parts and frame on Synca's own product page", sourceName: "Synca product page", sourceUrl: 'https://syncamassagechair.com/products/jp3000' },
+  'luraco-theater-sofy': { kind: 'buy', reason: "3 years of in-home service and 5 years of parts and frame for home use on Luraco's own warranty for the Sofy series, from a brand with no complaint pattern", sourceName: "Luraco warranty", sourceUrl: 'https://cdn.shopify.com/s/files/1/0111/0251/9396/files/5-YEAR_LIMITED_WARRANTY_INFORMATION-_LURACO_MA.pdf' },
   'positive-posture-brio-sport': { kind: 'buy', reason: "3 years of in-home parts and labor on its own listing", sourceName: "product listing", sourceUrl: 'https://www.wishrockrelaxation.com/products/positive-posture-brio-sport-massage-chair' },
 }
 
