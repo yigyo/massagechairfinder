@@ -48,7 +48,7 @@ export const BRAND_GRADES: Record<string, BrandGrade> = {
   'Daiwa':                { grade: 'C-', reason: "1 year of labor, and owners reporting waits of 2 to 8 months for parts", brandSlug: 'daiwa' },
   'Kahuna':               { grade: 'C-', reason: "warranty terms published only by dealers, and void for second owners", brandSlug: 'kahuna' },
   'Medical Breakthrough': { grade: 'D',  reason: "warranty stated only by retailers, and repeated bad-service reports" },
-  'Real Relax':           { grade: 'F',  reason: "a 1-year ship-in warranty with freight at the buyer's cost, an F at the Better Business Bureau, and chairs reported arriving used" },
+  'Real Relax':           { grade: 'F',  reason: "a 1-year ship-in warranty with freight at the buyer's cost, an F at the Better Business Bureau, and chairs reported arriving used", brandSlug: 'real-relax' },
 }
 
 const LURACO_PDF = 'https://cdn.shopify.com/s/files/1/1509/5162/files/luraco_warranty.pdf'
