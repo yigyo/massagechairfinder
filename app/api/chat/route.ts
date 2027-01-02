@@ -343,7 +343,7 @@ Infinity: Strong mid-range (mid to premium tier). Known for long L-tracks and go
 
 Human Touch: US company. Premium positioning. The Laevo ZG is vibration-based, not roller, important distinction. Strong for buyers who can't tolerate deep roller pressure.
 
-Luraco: US-made. Only massage chair manufacturer in the US. Best height accommodation in the catalog (to 6'10"). Ultra-premium pricing ($12,000 and up). 10-year warranty.
+Luraco: US-made. Only massage chair manufacturer in the US. Best height accommodation in the catalog (to 6'10"). Ultra-premium pricing ($12,000 and up). i9 Max Plus warranty: 3 years in-home parts and labor, 5 years parts, 10 years leather.
 
 
 JPMedics: Japanese-made. Known for quality construction and L-track design. Kumo 4D is highly regarded in the premium tier ($8,000-$11,999).

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.massagechairfinder.com/compare/luraco-i9-max-plus-vs-panasonic-mak1" },
   openGraph: pageOpenGraph("https://www.massagechairfinder.com/compare/luraco-i9-max-plus-vs-panasonic-mak1"),
   title: "Luraco i9 Max Plus vs Panasonic MAK1, Which Is Right for You?",
-  description: 'The Luraco i9 Max Plus is the lower-priced of the two, uses an L-track with zero gravity, and carries a 10-year warranty. The MAK1 has no zero gravity and uses an S-track. Here is the full comparison.',
+  description: 'The Luraco i9 Max Plus is the lower-priced of the two, uses an L-track with zero gravity, and carries 3 years of in-home parts and labor. The MAK1 has no zero gravity and uses an S-track. Here is the full comparison.',
 }
 
 export default function LuracoVsMAK1Page() {
@@ -55,7 +55,7 @@ export default function LuracoVsMAK1Page() {
 
       <p className="text-warm-gray text-lg mb-8">
         Both chairs sit in the ultra-premium tier ($12,000 and up) and represent the engineering-forward end of the category.
-        The Luraco i9 Max Plus is assembled in Irving, Texas and carries a 10-year warranty.
+        The Luraco i9 Max Plus is assembled in Irving, Texas and carries 3 years of in-home parts and labor, 5 years of parts and 10 years on the leather.
         The Panasonic MAK1 comes from one of Japan's most established electronics manufacturers.
         Despite similar price points, these chairs make very different choices on the features
         that matter most to buyers with chronic pain.
@@ -97,7 +97,7 @@ export default function LuracoVsMAK1Page() {
         <p className="text-charcoal">
           The <strong>Luraco i9 Max Plus</strong> is the stronger all-around chair for most buyers.
           It is the lower-priced of the two, covers a wider body size range, includes zero gravity and L-track
-          coverage, and carries a 10-year warranty. The <strong>MAK1</strong> is the right choice
+          coverage, and carries 3 years of in-home parts and labor. The <strong>MAK1</strong> is the right choice
           for buyers who specifically want Panasonic brand engineering, the 4D roller depth, or
           an S-track designed around upper back and neck focus. Buyers with lower back pain should
           note: the MAK1 has no zero gravity and uses an S-track that does not reach the hips.
@@ -188,14 +188,14 @@ export default function LuracoVsMAK1Page() {
         more on how 3D and 4D rollers compare.
       </p>
 
-      <h3 className="text-xl font-serif mb-2 text-navy">Made in USA and the 10-year warranty</h3>
+      <h3 className="text-xl font-serif mb-2 text-navy">Made in USA and the warranty</h3>
       <p className="text-charcoal mb-6">
         Luraco is the only massage chair manufacturer with a MADE IN USA certification,
-        assembling the i9 Max Plus in Irving, Texas. The 10-year warranty that comes with
-        the i9 Max Plus is the strongest in the category by a significant margin. At an
-        ultra-premium price point, warranty coverage is not a minor consideration. The MAK1
-        carries a standard manufacturer warranty. Owning an ultra-premium chair without a
-        decade of coverage is a meaningful risk that the i9 Max Plus eliminates.
+        assembling the i9 Max Plus in Irving, Texas. Its warranty covers parts and in-home labor
+        for 3 years, then parts for 2 more years and the leather for 10, which is more labor
+        cover than most chairs carry at any price. At an ultra-premium price point, warranty
+        coverage is not a minor consideration. The MAK1 carries a standard manufacturer
+        warranty, so confirm how many years of labor it includes before you buy.
       </p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
@@ -204,7 +204,7 @@ export default function LuracoVsMAK1Page() {
           <ul className="text-charcoal space-y-2 text-sm list-none p-0">
             <li className="flex items-baseline gap-2"><span className="text-navy">›</span><span>You have lower back pain, hip pain, or sciatica. L-track and zero gravity are the right tools for this profile.</span></li>
             <li className="flex items-baseline gap-2"><span className="text-navy">›</span><span>You are over 6 feet 2 inches. The i9 Max Plus is confirmed to 6 feet 10 inches. The MAK1 is not.</span></li>
-            <li className="flex items-baseline gap-2"><span className="text-navy">›</span><span>Long-term ownership confidence matters. The 10-year warranty and Made in USA certification are the strongest in the category.</span></li>
+            <li className="flex items-baseline gap-2"><span className="text-navy">›</span><span>Long-term ownership confidence matters. Three years of in-home labor cover and Made in USA certification set it apart.</span></li>
             <li className="flex items-baseline gap-2"><span className="text-navy">›</span><span>You want to spend less. It is the lower-priced of the two.</span></li>
           </ul>
           <div className="mt-4">
@@ -234,7 +234,7 @@ export default function LuracoVsMAK1Page() {
       <p className="text-charcoal mb-8">
         The i9 Max Plus is the stronger recommendation for most buyers comparing these two
         chairs. It is less expensive, covers more of the body, includes zero gravity, fits
-        a wider range of body types, and carries a 10-year warranty. The MAK1 is a thoughtfully
+        a wider range of body types, and carries 3 years of in-home parts and labor. The MAK1 is a thoughtfully
         engineered chair that earns its consideration for upper-back focused buyers who want
         infrared roller heat and Panasonic's engineering pedigree. But for buyers with lower
         back pain or any compression-related issue, the absence of zero gravity and L-track
