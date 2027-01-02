@@ -1,5 +1,6 @@
 import { CHAIRS, Chair, priceBand, priceTier, resolveAffiliateUrl } from '@/lib/chairs'
 import PriceBadge from '@/components/PriceBadge'
+import VerdictBadge from '@/components/VerdictBadge'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -600,6 +601,8 @@ export default async function ChairPage({ params }: { params: { slug: string } }
 
               <div className="mb-1"><PriceBadge chair={c} /></div>
               {c.priceEstimated && <p className="text-sm text-warm-gray mb-3">Price is estimated, verify on retailer site</p>}
+
+              {!isDiscontinued && <VerdictBadge chair={c} />}
 
               {/* Key spec pills */}
               <div className="flex flex-wrap gap-2 my-4">
