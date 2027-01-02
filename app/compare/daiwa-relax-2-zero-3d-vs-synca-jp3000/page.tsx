@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import CompareVerdicts from '@/components/CompareVerdicts'
 import { affiliateUrlById } from '@/lib/chairs'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -87,6 +88,8 @@ export default function ComparePage() {
           <p className="text-sm text-charcoal">$8,000-$11,999</p>
         </div>
       </div>
+
+      <CompareVerdicts ids={['daiwa-relax-2-zero-3d', 'synca-wellness-jp3000']} />
 
       <div className="mb-10 rounded-lg p-5" style={{ background: 'rgba(209,128,62,0.06)', border: '1px solid rgba(209,128,62,0.25)' }}>
         <p className="text-xs font-medium uppercase tracking-wider mb-3" style={{ color: '#D1803E' }}>Quick verdict</p>

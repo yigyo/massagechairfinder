@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import CompareVerdicts from '@/components/CompareVerdicts'
 import Image from 'next/image'
 import Link from 'next/link'
 import { pageOpenGraph } from '@/lib/seo'
@@ -88,6 +89,8 @@ export default function LuracoVsMAK1Page() {
           <p className="text-sm text-charcoal">$12,000 and up</p>
         </div>
       </div>
+
+      <CompareVerdicts ids={['luraco-i9-max-plus', 'panasonic-mak1']} />
 
       <div className="mb-10 rounded-lg p-5" style={{ background: 'rgba(209,128,62,0.06)', border: '1px solid rgba(209,128,62,0.25)' }}>
         <p className="text-xs font-medium uppercase tracking-wider mb-3" style={{ color: '#D1803E' }}>Quick verdict</p>
