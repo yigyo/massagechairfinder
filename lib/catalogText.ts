@@ -9,6 +9,7 @@
  */
 
 import { Chair, CHAIRS, MCF_CHAIRS, GOODWIN_CHAIRS, formatPrice, priceBand } from './chairs'
+import { getVerdict } from './verdicts'
 
 // ─── HELPERS ───────────────────────────────────────────────────────────────────
 
@@ -136,9 +137,10 @@ function goodwinLine(i: number, chair: Chair): string {
  * Returns the "## COMPLETE CHAIR CATALOG" section for the MCF finder/advisor prompt.
  * Includes only chairs where active === true && mcfActive !== false && inStock !== false.
  * OOS chairs (inStock === false) are excluded so the AI never recommends them.
+ * Avoid-verdict chairs (lib/verdicts.ts) are excluded too: the finder never recommends an Avoid.
  */
 export function buildMcfCatalogText(): string {
-  const chairs = MCF_CHAIRS.filter(c => c.inStock !== false)
+  const chairs = MCF_CHAIRS.filter(c => c.inStock !== false && getVerdict(c).kind !== 'avoid')
   const lines = chairs.map((chair, i) => mcfLine(i + 1, chair))
   return [
     '## COMPLETE CHAIR CATALOG',
