@@ -4,6 +4,7 @@ import { useState, useMemo } from 'react'
 import Link from 'next/link'
 import { Chair } from '@/lib/chairs'
 import PriceBadge from './PriceBadge'
+import { VerdictPill } from './VerdictBadge'
 import { chairScore } from '@/lib/scoring'
 
 interface Props {
@@ -99,7 +100,7 @@ function ChairRow({ chair, oos = false }: { chair: Chair; oos?: boolean }) {
             </>
           )}
         </div>
-        <PriceBadge chair={chair} />
+        <span className="flex flex-wrap items-center gap-2"><PriceBadge chair={chair} />{chair.active && <VerdictPill chair={chair} />}</span>
       </div>
     </Link>
   )

@@ -1,6 +1,7 @@
 import { getLocalBrand, getBrandSlugs } from '@/lib/local-brands'
 import { CHAIRS, priceBand } from '@/lib/chairs'
 import PriceBadge from '@/components/PriceBadge'
+import { VerdictPill } from '@/components/VerdictBadge'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { autolink } from '@/lib/autolink'
@@ -207,6 +208,7 @@ export default function BrandPage({ params }: { params: { slug: string } }) {
                     </div>
                     <div className="text-right shrink-0">
                       <PriceBadge chair={chair} />
+                      {chair.active && <div className="mt-1"><VerdictPill chair={chair} /></div>}
                     </div>
                   </div>
                 </Link>

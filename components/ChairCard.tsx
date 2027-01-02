@@ -4,6 +4,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { Chair, resolveAffiliateUrl } from '@/lib/chairs'
 import PriceBadge from './PriceBadge'
+import { VerdictPill } from './VerdictBadge'
 import { affiliateClick } from '@/lib/gtag'
 
 function trackBadgeColor(track: string) {
@@ -83,7 +84,7 @@ export default function ChairCard({ chair }: { chair: Chair }) {
 
       {/* Price + CTA */}
       <div className="flex items-center justify-between pt-4 border-t border-sand">
-        <PriceBadge chair={chair} />
+        <span className="flex flex-wrap items-center gap-2"><PriceBadge chair={chair} />{chair.active && <VerdictPill chair={chair} />}</span>
         {resolveAffiliateUrl(chair) && (
           <a
             href={resolveAffiliateUrl(chair)}
