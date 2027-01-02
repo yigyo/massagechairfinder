@@ -38,7 +38,7 @@ export default function VerdictBadge({ chair }: { chair: Chair }) {
         <VerdictPill chair={chair} />
         {g && <span className="text-xs text-warm-gray">Brand service grade: <strong style={{ color: hex }}>{g.grade}</strong></span>}
       </div>
-      <p className="text-sm text-charcoal leading-relaxed">{v.reason}</p>
+      <p className="text-sm text-charcoal leading-relaxed">{v.reason}{/[.!?]$/.test(v.reason) ? '' : '.'}</p>
       <details className="mt-2 text-sm text-charcoal">
         <summary className="cursor-pointer text-bronze font-medium">See the evidence</summary>
         <div className="mt-2 space-y-2 leading-relaxed">
@@ -48,7 +48,7 @@ export default function VerdictBadge({ chair }: { chair: Chair }) {
           {g && (
             <p>
               {chair.brand} is graded {g.grade} on what happens after the sale: {g.reason}.
-              {g.brandSlug && (<> The full report card is on the <Link href={'/brands/' + g.brandSlug} className="underline hover:text-bronze">{chair.brand} brand page</Link>.</>)}
+              {g.brandSlug && (<> More on the <Link href={'/brands/' + g.brandSlug} className="underline hover:text-bronze">{chair.brand} brand page</Link>.</>)}
             </p>
           )}
           <p className="text-warm-gray">
